@@ -1,929 +1,209 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Expertia — IA &amp; automatisation pour entreprises de l'Océan Indien</title>
-<meta name="description" content="Consultant IA et automatisation pour entreprises structurées de l'Océan Indien — Réunion, Madagascar, Maurice, Mayotte. Audit gratuit de 30 minutes, résultats concrets et chiffrés.">
+<html lang="fr"><head><meta charset="utf-8">
+<title>Expertia : logo, impression, film, site et appli à Nosy Be</title>
+<meta name="description" content="Logo, tee-shirt, flyer, visuels, film, site web et application : regardez ce qu'on a créé pour nos trois marques à Nosy Be, choisissez ce qui vous plaît et demandez un devis.">
 <link rel="canonical" href="https://expertia-oi.com/">
-<meta property="og:title" content="Expertia — Consultant IA & automatisation, Océan Indien">
-<meta property="og:description" content="Consultant IA et automatisation pour entreprises structurées de l'Océan Indien — Réunion, Madagascar, Maurice, Mayotte. Audit gratuit de 30 minutes, résultats concrets et chiffrés.">
-<meta property="og:type" content="website">
+<meta property="og:title" content="Tout ça, c'est nous. Expertia, Nosy Be">
+<meta property="og:description" content="Logo, tee-shirt, flyer, film, site, appli. Choisissez ce qui vous plaît, demandez un devis.">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">
 <meta property="og:url" content="https://expertia-oi.com/">
-<meta property="og:image" content="https://expertia-oi.com/images/logo-expertia.webp">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta property="og:image" content="https://expertia-oi.com/vitrine/partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/vitrine/icone.png"><link rel="apple-touch-icon" href="/vitrine/icone.png">
+<link rel="preload" href="/vitrine/f/sg.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Expertia","url":"https://expertia-oi.com/","image":"https://expertia-oi.com/vitrine/partage.jpg","address":{"@type":"PostalAddress","addressLocality":"Nosy Be","addressCountry":"MG"},"areaServed":["Nosy Be","Madagascar"],"description":"Création de logos, impressions, textile, visuels, films, sites web et applications."}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-  :root{
-    --ink:#0B1320;
-    --ink-soft:#16213A;
-    --paper:#F5F6F4;
-    --paper-dim:#EDEEEA;
-    --line:#D8DCE1;
-    --line-dark:#2A3550;
-    --signal:#FF5A1F;
-    --signal-dim:#E04F1B;
-    --slate:#4B5563;
-    --slate-light:#7A8290;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  html{scroll-behavior:smooth;}
-  body{
-    background:var(--paper);
-    color:var(--ink);
-    font-family:'IBM Plex Sans', sans-serif;
-    line-height:1.55;
-    -webkit-font-smoothing:antialiased;
-  }
-  h1,h2,h3{
-    font-family:'Space Grotesk', sans-serif;
-    font-weight:600;
-    letter-spacing:-0.01em;
-    line-height:1.08;
-  }
-  .mono{
-    font-family:'IBM Plex Mono', monospace;
-    letter-spacing:0.04em;
-  }
-  .eyebrow{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:0.72rem;
-    letter-spacing:0.12em;
-    text-transform:uppercase;
-    color:var(--signal);
-    display:flex;
-    align-items:center;
-    gap:0.6rem;
-  }
-  .eyebrow::before{
-    content:"";
-    width:6px; height:6px;
-    background:var(--signal);
-    border-radius:50%;
-    flex-shrink:0;
-  }
-  .wrap{max-width:1120px; margin:0 auto; padding-left:1.5rem; padding-right:1.5rem;}
-  section{padding:5.5rem 0;}
-  @media(min-width:768px){ section{padding:8rem 0;} }
-
-  a{color:inherit; text-decoration:none;}
-  a:focus-visible, button:focus-visible{outline:2px solid var(--signal); outline-offset:3px;}
-
-  .btn{
-    display:inline-flex; align-items:center; gap:0.5rem;
-    padding:0.9rem 1.6rem;
-    font-size:0.95rem; font-weight:500;
-    border-radius:2px;
-    cursor:pointer;
-    transition:transform 150ms ease, background 150ms ease, color 150ms ease, border-color 150ms ease;
-    white-space:nowrap;
-  }
-  .btn:hover{ transform:translateY(-1px); }
-  @media (prefers-reduced-motion: reduce){ .btn:hover{transform:none;} }
-  .btn-signal{ background:var(--signal); color:var(--ink); }
-  .btn-signal:hover{ background:var(--signal-dim); }
-  .btn-outline{ border:1px solid var(--line); color:var(--ink); background:transparent; }
-  .btn-outline:hover{ border-color:var(--ink); }
-  .btn-outline-dark{ border:1px solid var(--line-dark); color:var(--paper); background:transparent; }
-  .btn-outline-dark:hover{ border-color:var(--paper); }
-
-  .hairline{ border-top:1px solid var(--line); }
-  .hairline-dark{ border-top:1px solid var(--line-dark); }
-
-  .chart-line{
-    position:absolute; inset:0;
-    pointer-events:none;
-  }
-
-  .case-card{
-    border:1px solid var(--line);
-    background:#fff;
-    padding:2rem;
-    transition:border-color 200ms ease;
-  }
-  .case-card:hover{ border-color:var(--ink); }
-
-  .badge-type{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:0.65rem;
-    letter-spacing:0.08em;
-    text-transform:uppercase;
-    background:var(--paper-dim);
-    color:var(--slate);
-    padding:0.25rem 0.55rem;
-    border:1px solid var(--line);
-    display:inline-block;
-  }
-
-  .placeholder{
-    color:var(--slate-light);
-    font-style:italic;
-    font-size:0.9rem;
-  }
-
-  .feature-grid > div{
-    border-top:1px solid var(--line);
-    padding-top:1.75rem;
-  }
-
-  .island-dot{
-    fill:var(--signal);
-  }
-
-  nav .nav-link{
-    font-size:0.92rem;
-    color:var(--slate);
-  }
-  nav .nav-link:hover{ color:var(--ink); }
-
-  .coords{ font-size:0.72rem; color:var(--slate-light); }
-
-  details summary{
-    cursor:pointer;
-    list-style:none;
-    display:inline-flex;
-    align-items:center;
-    gap:0.5rem;
-    margin-top:1.1rem;
-    font-size:0.85rem;
-    font-weight:500;
-    color:var(--ink);
-  }
-  details summary::-webkit-details-marker{ display:none; }
-  details summary::before{
-    content:"+";
-    color:var(--signal);
-    font-weight:700;
-    font-size:1rem;
-  }
-  details[open] summary::before{ content:"–"; }
-  details[open] summary{ margin-bottom:0.4rem; }
-</style>
-</head>
-<body>
-
-<!-- ============ NAV ============ -->
-<header class="hairline" style="position:sticky; top:0; background:rgba(245,246,244,0.92); backdrop-filter:blur(6px); z-index:50;">
-  <div class="wrap" style="display:flex; align-items:center; justify-content:space-between; padding-top:1.1rem; padding-bottom:1.1rem;">
-    <a href="#" style="display:flex; align-items:center;"><img src="/images/logo-expertia.webp" alt="Expertia" style="height:26px; width:auto;"></a>
-    <nav style="display:none; gap:2rem;" class="md-nav">
-      <a class="nav-link" href="#constat">Le constat</a>
-      <a class="nav-link" href="#methode">Méthode</a>
-      <a class="nav-link" href="#preuve">Résultats</a>
-      <a class="nav-link" href="#solutions">Solutions</a>
-      <a class="nav-link" href="#profil">Profil</a>
-    </nav>
-    <a href="#cta-final" class="btn btn-signal" style="padding:0.6rem 1.1rem; font-size:0.85rem;">Audit gratuit</a>
-  </div>
-</header>
-
-<!-- ============ 1. HERO ============ -->
-<section style="background:var(--ink); color:var(--paper); position:relative; overflow:hidden; padding-top:6rem; padding-bottom:6rem;">
-  <!-- signature chart motif: dotted navigation line across the four islands -->
-  <svg class="chart-line" viewBox="0 0 1200 700" preserveAspectRatio="none" style="opacity:0.5;">
-    <path d="M 120 560 Q 320 480 480 380 T 760 220 T 1040 110" fill="none" stroke="#3A4668" stroke-width="1.2" stroke-dasharray="2 7"/>
-    <circle cx="120" cy="560" r="4" class="island-dot"/>
-    <circle cx="480" cy="380" r="4" class="island-dot"/>
-    <circle cx="760" cy="220" r="4" class="island-dot"/>
-    <circle cx="1040" cy="110" r="4" class="island-dot"/>
-  </svg>
-
-  <div class="wrap" style="position:relative; max-width:840px;">
-    <p class="eyebrow mono" style="color:#9FB0D8;"><span style="color:#9FB0D8;">●</span>&nbsp; 21.1°S 55.5°E — OCÉAN INDIEN</p>
-    <h1 style="font-size:clamp(2.1rem, 5vw, 3.4rem); margin-top:1.4rem; max-width:760px;">
-      L'IA peut transformer votre entreprise.<br>
-      <span style="color:var(--signal);">Reste à savoir où.</span>
-    </h1>
-    <p style="margin-top:1.6rem; font-size:1.08rem; color:#C5CCDE; max-width:560px;">
-      Consultant IA basé dans l'Océan Indien, j'accompagne les entreprises structurées de la Réunion, Madagascar, Maurice et Mayotte dans l'identification et la mise en place de solutions concrètes d'automatisation — sans jargon, sans surcouche technique inutile.
-    </p>
-
-    <div style="margin-top:2.4rem; display:flex; flex-wrap:wrap; gap:1rem;">
-      <a href="mailto:contact@expertia-oi.com" class="btn btn-signal">Nous écrire</a>
-      <a href="#cta-final" class="btn btn-outline-dark">Réserver un audit gratuit</a>
-    </div>
-
-    <ul style="margin-top:3rem; display:flex; flex-wrap:wrap; gap:1.8rem; list-style:none; font-size:0.88rem; color:#9FA8BD;">
-      <li>✓ Audit gratuit de 30 minutes</li>
-      <li>✓ Plan d'action personnalisé</li>
-      <li>✓ Réunion · Madagascar · Maurice · Mayotte</li>
-    </ul>
-    <!-- CHIFFRE CLE A AJOUTER ICI (ex: heures récupérées par les clients, nombre d'entreprises accompagnées) -->
-  </div>
-</section>
-
-<!-- ============ 2. DERNIERS PROJETS ============ -->
-<section id="recent" style="background:var(--paper-dim); padding:4rem 0 4.5rem;">
-  <div class="wrap">
-    <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:0.8rem; margin-bottom:2.4rem;">
-      <div>
-        <p class="eyebrow">MES DERNIERS PROJETS</p>
-        <h2 style="font-size:clamp(1.4rem, 2.8vw, 1.9rem); margin-top:0.8rem; max-width:520px;">Ce sur quoi je travaille en ce moment.</h2>
-      </div>
-      <a href="#preuve" style="font-size:0.88rem; color:var(--signal); font-weight:500; white-space:nowrap;">Voir tous les résultats →</a>
-    </div>
-
-    <div style="display:grid; grid-template-columns:1fr; gap:1.4rem;" class="md-grid-2">
-
-      <!-- Projet 1 — Transition digitale Le Dimore del Salento -->
-      <div class="case-card" style="border-top:3px solid var(--signal); display:flex; flex-direction:column;">
-
-        <!-- En-tête : texte + logo -->
-        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:1rem;">
-          <div style="flex:1; min-width:0;">
-            <p class="mono" style="font-size:0.65rem; color:var(--signal); letter-spacing:0.12em; margin-bottom:0.7rem;">● EN COURS · JUILLET 2026</p>
-            <h3 style="font-size:1.08rem; line-height:1.25;">Transition digitale complète<br><span style="color:var(--signal);">Le Dimore del Salento</span></h3>
-            <p class="coords mono" style="margin-top:0.35rem;">Madirokely · Nosy Be · Client italien · 5 logements</p>
-          </div>
-          <div style="flex-shrink:0; padding:0.5rem; border:1px solid var(--line); border-radius:4px; background:#fff; display:flex; align-items:center; justify-content:center; width:80px; height:80px;">
-            <img src="/images/logo-dimore.webp" alt="Le Dimore del Salento" style="max-width:100%; max-height:100%; object-fit:contain; display:block;">
-          </div>
-        </div>
-
-        <p style="margin-top:1rem; font-size:0.88rem; color:var(--slate); line-height:1.6;">
-          Zéro présence en ligne, zéro visuels, zéro stratégie de prix. Accompagnement complet de A à Z pour un lancement sur Airbnb, Rentanoo et les réseaux sociaux.
-        </p>
-
-        <!-- Services pills -->
-        <div style="margin-top:1.1rem; display:flex; flex-wrap:wrap; gap:0.4rem;">
-          <span class="pill pill-signal">Étude de marché IA</span>
-          <span class="pill">Photos pro</span>
-          <span class="pill">Vidéo</span>
-          <span class="pill">Airbnb · Booking</span>
-          <span class="pill">Rentanoo</span>
-          <span class="pill">Facebook</span>
-          <span class="pill">Site web</span>
-        </div>
-
-        <!-- Metric + CTA -->
-        <div style="margin-top:1.4rem; padding-top:1.1rem; border-top:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.8rem;">
-          <div style="font-size:0.82rem; color:var(--slate);">
-            <span style="font-family:'Space Grotesk',sans-serif; font-size:1.5rem; font-weight:700; color:var(--signal);">7</span>
-            <span style="margin-left:0.3rem;">services · en cours</span>
-          </div>
-          <a href="/dimore-del-salento.html" class="btn btn-signal" style="font-size:0.83rem; padding:0.55rem 1.1rem;">Voir le projet →</a>
-        </div>
-      </div>
-
-      <!-- Projet 2 — PEM -->
-      <div class="case-card" style="border-top:3px solid var(--signal); display:flex; flex-direction:column;">
-        <!-- En-tête : texte + logo -->
-        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:1rem;">
-          <div style="flex:1; min-width:0;">
-            <p class="mono" style="font-size:0.65rem; color:var(--signal); letter-spacing:0.12em; margin-bottom:0.7rem;">● EN COURS · JUILLET 2026</p>
-            <h3 style="font-size:1.08rem; line-height:1.25;">E-commerce click &amp; collect<br><span style="color:var(--signal);">PEM — Hard discount, Nosy Be</span></h3>
-            <p class="coords mono" style="margin-top:0.35rem;">Commerce de gros · Nosy Be · B2B → Grand public</p>
-          </div>
-          <div style="flex-shrink:0; padding:0.5rem; border:1px solid var(--line); border-radius:4px; background:#fff; display:flex; align-items:center; justify-content:center; width:80px; height:80px;">
-            <img src="/images/logo-pem.webp" alt="PEM" style="max-width:100%; max-height:100%; object-fit:contain; display:block;">
-          </div>
-        </div>
-
-        <p style="margin-top:1rem; font-size:0.88rem; color:var(--slate); line-height:1.6;">
-          Les clients professionnels commandent aujourd'hui par capture d'écran WhatsApp. Objectif : un site e-commerce click &amp; collect opérationnel pour les pros — et ouvert aux particuliers dans 6 mois.
-        </p>
-
-        <!-- Pills -->
-        <div style="margin-top:1.1rem; display:flex; flex-wrap:wrap; gap:0.4rem;">
-          <span class="pill pill-signal">E-commerce</span>
-          <span class="pill">Click &amp; collect</span>
-          <span class="pill">B2B → B2C</span>
-          <span class="pill">Stratégie digitale</span>
-          <span class="pill">Facebook</span>
-        </div>
-
-        <!-- Metric + CTA -->
-        <div style="margin-top:1.4rem; padding-top:1.1rem; border-top:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.8rem;">
-          <div style="font-size:0.82rem; color:var(--slate);">
-            <span style="font-family:'Space Grotesk',sans-serif; font-size:1.4rem; font-weight:700; color:var(--signal);">100 %</span>
-            <span style="margin-left:0.3rem;">B2B · ouverture grand public dans 6 mois</span>
-          </div>
-          <a href="/pem.html" class="btn btn-signal" style="font-size:0.83rem; padding:0.55rem 1.1rem;">Voir le projet →</a>
-        </div>
-      </div>
-
-      <!-- Projet 3 — Rentanoo -->
-      <div class="case-card">
-        <p class="mono" style="font-size:0.68rem; color:var(--slate-light); letter-spacing:0.1em; margin-bottom:0.6rem;">● LIVE · rentanoo.com</p>
-        <h3 style="font-size:1.05rem;">Rentanoo — plateforme de location, Nosy Be</h3>
-        <p class="coords mono" style="margin-top:0.3rem;">Location véhicules &amp; hébergements · Océan Indien</p>
-        <p style="margin-top:0.9rem; font-size:0.9rem; color:var(--slate); max-width:520px;">Les professionnels du tourisme à Nosy Be étaient invisibles en ligne. Rentanoo regroupe leur offre sur une plateforme unique — catalogue, réservation, paiement Stripe, confirmations automatiques, état des lieux digitalisé. 1ère position Google deux mois après le lancement.</p>
-        <div style="margin-top:1.2rem; display:flex; flex-wrap:wrap; gap:1.2rem; font-size:0.85rem;">
-          <span style="color:var(--slate);"><span style="color:var(--signal); font-weight:600;">#1</span> Google en 2 mois</span>
-          <span style="color:var(--slate);"><span style="color:var(--signal); font-weight:600;">0 €/mois</span> de logiciel</span>
-          <span style="color:var(--slate);"><span style="color:var(--signal); font-weight:600;">100 %</span> automatisé</span>
-        </div>
-        <div style="margin-top:1.3rem;">
-          <a href="https://rentanoo.com/" target="_blank" rel="noopener" style="font-size:0.85rem; color:var(--ink); border-bottom:1px solid var(--ink);">Voir rentanoo.com →</a>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============ 3. LE CONSTAT ============ -->
-<section id="constat">
-  <div class="wrap" style="max-width:760px;">
-    <p class="eyebrow">18.9°S 47.5°E — LE CONSTAT</p>
-    <h2 style="font-size:clamp(1.6rem, 3.4vw, 2.3rem); margin-top:1.2rem;">
-      Vous savez que l'IA peut changer votre activité. Vous ne savez pas par où commencer.
-    </h2>
-
-    <div style="margin-top:2.4rem; display:flex; flex-direction:column; gap:1.3rem; font-size:1.04rem; color:var(--slate);">
-      <p>Le marché est saturé de promesses sans méthode claire.</p>
-      <p>Le risque n'est pas de ne pas agir. C'est d'agir mal — mauvais outil, mauvaise priorité, argent perdu.</p>
-      <p style="color:var(--ink); font-weight:500;">Vous n'avez pas besoin qu'on vous vende l'IA. Vous avez besoin de savoir, concrètement, où elle s'applique chez vous.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 3. METHODE / AUDIT ============ -->
-<section id="methode" style="background:var(--ink); color:var(--paper);">
-  <div class="wrap">
-    <div style="display:grid; grid-template-columns:1fr; gap:3rem;" class="md-grid-2">
-      <div>
-        <p class="eyebrow">20.3°S 57.6°E — LA MÉTHODE</p>
-        <h2 style="font-size:clamp(1.7rem, 3.6vw, 2.4rem); margin-top:1.2rem; max-width:480px;">
-          Votre point de départ : un audit clair, pas une liste d'outils.
-        </h2>
-        <p style="margin-top:1.4rem; color:#B9C1D4; max-width:460px;">
-          30 minutes. Un diagnostic réel, pas un argumentaire de vente.
-        </p>
-      </div>
-
-      <div>
-        <p class="mono" style="font-size:0.78rem; color:#7C87A3; margin-bottom:1rem;">PENDANT L'AUDIT</p>
-        <ul style="display:flex; flex-direction:column; gap:0.9rem; list-style:none; font-size:0.95rem; color:#D7DBE6;">
-          <li style="padding-left:1.2rem; border-left:2px solid var(--signal);">Analyse de l'activité et des process existants</li>
-          <li style="padding-left:1.2rem; border-left:2px solid var(--signal);">Identification des points de blocage réels</li>
-        </ul>
-
-        <p class="mono" style="font-size:0.78rem; color:#7C87A3; margin-top:2.2rem; margin-bottom:1rem;">APRÈS L'AUDIT</p>
-        <ul style="display:flex; flex-direction:column; gap:0.5rem; list-style:none; font-size:0.95rem; color:#D7DBE6;">
-          <li>✓ Compte-rendu personnalisé</li>
-          <li>✓ Plan d'action priorisé</li>
-          <li>✓ Cahier des charges des actions à mettre en place</li>
-          <li>✓ Devis personnalisé</li>
-        </ul>
-
-        <a href="#cta-final" class="btn btn-signal" style="margin-top:2.2rem;">Réserver mon audit gratuit</a>
-        <p style="margin-top:1.2rem; font-size:0.92rem; color:#9FA8BD;">Avec moi, pas de perte de temps.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 4. PREUVE ============ -->
-<section id="preuve">
-  <div class="wrap">
-    <p class="eyebrow">RÉSULTATS</p>
-    <h2 style="font-size:clamp(1.7rem, 3.6vw, 2.4rem); margin-top:1.2rem; max-width:600px;">
-      Des résultats concrets, pas des promesses.
-    </h2>
-
-    <div style="margin-top:3rem; display:grid; grid-template-columns:1fr; gap:1.5rem;" class="md-grid-2">
-      <div class="case-card">
-        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-          <h3 style="font-size:1.1rem;">Automatisation commerciale</h3>
-        </div>
-        <p class="coords mono" style="margin-top:0.3rem;">Maestro Media · Agence digitale</p>
-        <div style="margin-top:1.4rem; display:flex; flex-direction:column; gap:0.7rem; font-size:0.92rem;">
-          <p><span style="color:var(--signal); font-weight:600;">Problème —</span> après chaque appel prospect, 30 minutes perdues en paperasse : compte-rendu, mise à jour du CRM, relance, envoi de documentation.</p>
-          <p><span style="color:var(--signal); font-weight:600;">Solution —</span> tout se génère automatiquement après l'appel : compte-rendu rédigé, CRM mis à jour, relance programmée, documentation envoyée.</p>
-          <p><span style="color:var(--signal); font-weight:600;">Résultat —</span></p>
-        </div>
-
-        <div style="margin-top:1.2rem; max-width:640px;">
-          <p class="mono" style="font-size:0.7rem; color:var(--slate-light); margin-bottom:1rem;">LE CALCUL — SUR UNE JOURNÉE DE 8H (480 MIN)</p>
-
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:2rem;" class="md-grid-2">
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light);">AVANT</p>
-              <div style="display:flex; height:12px; width:100%; margin-top:0.6rem; border-radius:2px; overflow:hidden; background:var(--paper-dim);">
-                <div style="width:25%; background:var(--ink);"></div>
-                <div style="width:75%; background:var(--signal);"></div>
-              </div>
-              <p style="margin-top:0.6rem; font-size:0.8rem; color:var(--slate);">10 min appel + 30 min paperasse = 40 min</p>
-              <p style="margin-top:0.9rem; font-family:'Space Grotesk',sans-serif; font-size:2rem; font-weight:600; color:var(--ink);">12<span style="font-size:0.78rem; font-weight:400; color:var(--slate); margin-left:0.4rem;">appels / jour</span></p>
-            </div>
-
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light);">APRÈS</p>
-              <div style="display:flex; height:12px; width:32%; margin-top:0.6rem; border-radius:2px; overflow:hidden; background:var(--paper-dim);">
-                <div style="width:77%; background:var(--ink);"></div>
-                <div style="width:23%; background:var(--signal);"></div>
-              </div>
-              <p style="margin-top:0.6rem; font-size:0.8rem; color:var(--slate);">10 min appel + 3 min paperasse = 13 min</p>
-              <p style="margin-top:0.9rem; font-family:'Space Grotesk',sans-serif; font-size:2rem; font-weight:600; color:var(--signal);">36<span style="font-size:0.78rem; font-weight:400; color:var(--slate); margin-left:0.4rem;">appels / jour</span></p>
-            </div>
-          </div>
-
-          <div style="display:flex; gap:1.2rem; margin-top:1rem; font-size:0.75rem; color:var(--slate-light);">
-            <span><span style="display:inline-block; width:8px; height:8px; background:var(--ink); margin-right:0.4rem; border-radius:1px;"></span>Appel</span>
-            <span><span style="display:inline-block; width:8px; height:8px; background:var(--signal); margin-right:0.4rem; border-radius:1px;"></span>Paperasse</span>
-          </div>
-
-          <p style="margin-top:1.3rem; font-weight:600; font-size:1.05rem; color:var(--ink);">3x plus d'appels possibles. Même journée de travail.</p>
-        </div>
-        <a href="https://maestromedia.fr/" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:0.4rem; margin-top:1.2rem; font-size:0.85rem; color:var(--ink); border-bottom:1px solid var(--ink);">
-          Voir maestromedia.fr →
-        </a>
-      </div>
-
-      <div class="case-card">
-        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-          <h3 style="font-size:1.1rem;">Tri et scoring des candidatures</h3>
-        </div>
-        <p class="coords mono" style="margin-top:0.3rem;">Cefora · Centre de formation</p>
-        <div style="margin-top:1.4rem; display:flex; flex-direction:column; gap:0.7rem; font-size:0.92rem;">
-          <p><span style="color:var(--signal); font-weight:600;">Problème —</span> 200 CV reçus par jour, 7 commerciaux pour trier, contacter, prendre rendez-vous. Les meilleurs profils attendent — et partent ailleurs.</p>
-          <p><span style="color:var(--signal); font-weight:600;">Solution —</span> tri et scoring automatique des candidatures. Les profils pertinents sont rappelés en priorité, sans attendre.</p>
-          <p><span style="color:var(--signal); font-weight:600;">Résultat —</span></p>
-        </div>
-
-        <div style="margin-top:1.2rem; max-width:640px;">
-          <p class="mono" style="font-size:0.7rem; color:var(--slate-light); margin-bottom:1rem;">LE CALCUL — TRAITEMENT DE 200 CANDIDATURES</p>
-
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:2rem;" class="md-grid-2">
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light);">AVANT</p>
-              <div style="height:12px; width:100%; margin-top:0.6rem; border-radius:2px; background:var(--signal);"></div>
-              <p style="margin-top:0.6rem; font-size:0.8rem; color:var(--slate);">Traitement manuel</p>
-              <p style="margin-top:0.9rem; font-family:'Space Grotesk',sans-serif; font-size:2rem; font-weight:600; color:var(--ink);">7<span style="font-size:0.78rem; font-weight:400; color:var(--slate); margin-left:0.4rem;">jours</span></p>
-            </div>
-
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light);">APRÈS</p>
-              <div style="height:12px; width:14%; margin-top:0.6rem; border-radius:2px; background:var(--ink);"></div>
-              <p style="margin-top:0.6rem; font-size:0.8rem; color:var(--slate);">Tri &amp; scoring automatiques</p>
-              <p style="margin-top:0.9rem; font-family:'Space Grotesk',sans-serif; font-size:2rem; font-weight:600; color:var(--signal);">24h</p>
-            </div>
-          </div>
-
-          <p style="margin-top:1.3rem; font-weight:600; font-size:1.05rem; color:var(--ink);">7x plus rapide pour capter les meilleurs profils, avant la concurrence.</p>
-          <p style="margin-top:0.6rem; font-size:0.88rem; color:var(--slate);">Des apprentis placés plus vite en entreprise. Une image plus professionnelle — pour le centre comme pour les candidats.</p>
-        </div>
-
-        <a href="https://cefora.re/" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:0.4rem; margin-top:1.2rem; font-size:0.85rem; color:var(--ink); border-bottom:1px solid var(--ink);">
-          Voir cefora.re →
-        </a>
-      </div>
-
-      <div class="case-card">
-        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-          <h3 style="font-size:1.1rem;">Agent IA pour la prise de réservations</h3>
-        </div>
-        <p class="coords mono" style="margin-top:0.3rem;">L'Auberge du Relais · Restaurant créole, Saint-Leu</p>
-        <div style="margin-top:1.4rem; display:flex; flex-direction:column; gap:0.7rem; font-size:0.92rem;">
-          <p><span style="color:var(--signal); font-weight:600;">Problème —</span> le patron est seul aux commandes — accueil, service, addition, gestion, courses, comptabilité. Pas le temps de répondre au téléphone : les réservations, et les clients, passent à côté.</p>
-          <p><span style="color:var(--signal); font-weight:600;">Solution —</span> un agent IA répond aux appels, prend les réservations à sa place, et remplit son agenda en ligne automatiquement.</p>
-        </div>
-
-        <div style="margin-top:1.2rem; max-width:640px;">
-          <p class="mono" style="font-size:0.7rem; color:var(--slate-light); margin-bottom:1rem;">AVANT / APRÈS</p>
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:2rem;" class="md-grid-2">
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light);">AVANT</p>
-              <p style="margin-top:0.6rem; font-size:0.92rem; color:var(--slate);">Service à l'improvisation. Aucune réservation prise par téléphone.</p>
-            </div>
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light);">APRÈS</p>
-              <p style="margin-top:0.6rem; font-family:'Space Grotesk',sans-serif; font-size:1.7rem; font-weight:600; color:var(--signal);">3 semaines<span style="font-size:0.78rem; font-weight:400; color:var(--slate); margin-left:0.4rem; display:block; font-family:'IBM Plex Sans',sans-serif;">complet à l'avance</span></p>
-            </div>
-          </div>
-          <p style="margin-top:1.3rem; font-weight:600; font-size:1.05rem; color:var(--ink);">Plein 3 semaines à l'avance depuis la mise en place. Sans rater un appel.</p>
-        </div>
-
-        <a href="https://www.google.com/search?sca_esv=8d74949394e43b3b&sxsrf=APpeQnuk3EuK81gOr4AJChfySKiQXkJ3IA:1782212001443&q=auberge+du+relais+saint+leu&si=APenkKm7iecQ4G6P-TsbSMFKIQtv3EFIqRAFw-i8uEbk55Z-_xIHtYwCRlOKk8OmbCXkme_CS5vvhvV5EC-9ATnBTayb71E8r4IgF3x1AjchzaiXBVD5u44%3D&uds=AJ5uw19DulAIjewA7JMtOIZPdM0lEVMW9zMI78mtntsf-ONqZ9nljrCR0u1eMDfvzxC4O95uddFqKyRIScn8NkbDyToDdtHtcKn93MiteEWXwLVOHHMG02PtXugo1CIhIqFd5fA0onz4&sa=X&ved=2ahUKEwjSpIqKmZ2VAxWvQkEAHZ7UNRoQ3PALegQIFxAE&biw=1470&bih=801&dpr=2&zx=1782212008282" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:0.4rem; margin-top:1.2rem; font-size:0.85rem; color:var(--ink); border-bottom:1px solid var(--ink);">
-          Voir les avis Google →
-        </a>
-      </div>
-
-      <details style="grid-column:1/-1; margin-top:0.5rem;">
-        <summary>Voir plus de projets réalisés</summary>
-        <div style="margin-top:1.2rem;">
-      <div class="case-card" style="grid-column:1/-1;">
-        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-          <h3 style="font-size:1.1rem;">Rentanoo</h3>
-        </div>
-        <p class="coords mono" style="margin-top:0.3rem;">Location · Nosy Be · Océan Indien</p>
-
-        <div style="margin-top:1.6rem; display:flex; flex-direction:column; gap:0.8rem; font-size:0.95rem; max-width:640px;">
-          <p><span style="color:var(--signal); font-weight:600;">Problème —</span> à Nosy Be, les professionnels du tourisme ne maîtrisent ni leur présence en ligne, ni les outils digitaux. Résultat : ils restent invisibles, là où se joue aujourd'hui la réservation.</p>
-          <p><span style="color:var(--signal); font-weight:600;">Solution —</span> rentanoo.com répond directement à ce problème : une plateforme qui regroupe l'intégralité de leur offre de location, avec une stratégie de communication qui leur donne une image moderne, professionnelle, et qui touche plus de clients.</p>
-        </div>
-
-        <div style="margin-top:1.6rem;">
-          <p style="font-size:0.95rem;"><span style="color:var(--signal); font-weight:600;">Résultat —</span> 1ère position sur Google, seulement 2 mois après le lancement du site.</p>
-          <img src="/images/rentanoo-classement-google.webp" alt="Rentanoo classé 1er sur Google pour 'location scooter nosy be'" style="margin-top:0.6rem; width:100%; max-width:640px; border:1px solid var(--line); border-radius:4px;">
-          <img src="/images/rentanoo-stats-visibilite.webp" alt="Statistiques de visibilité en ligne Rentanoo : visiteurs, impressions, taux de clic, position Google" style="margin-top:0.6rem; width:100%; max-width:640px; border:1px solid var(--line); border-radius:4px;">
-        </div>
-
-        <p class="mono" style="font-size:0.7rem; color:var(--slate-light); margin-top:1.4rem; margin-bottom:0.6rem;">BONUS — CONFIRMATION AUTOMATIQUE DES RÉSERVATIONS</p>
-        <p style="font-size:0.92rem; color:var(--slate); max-width:640px;">Chaque demande déclenche un email professionnel, automatiquement : récapitulatif complet, envoyé au client et au propriétaire, sans intervention humaine et sans dépendre d'un service tiers d'envoi de mail coûteux.</p>
-        <div style="margin-top:0.8rem; display:grid; grid-template-columns:1fr 1fr; gap:1rem; max-width:640px;" class="md-grid-2">
-          <img src="/images/rentanoo-workflow-reservations.webp" alt="Workflow d'automatisation Rentanoo : webhook, fusion des données, envoi des emails de confirmation" style="width:100%; border:1px solid var(--line); border-radius:4px;">
-          <img src="/images/rentanoo-email-confirmation.webp" alt="Email de confirmation de réservation automatique envoyé par Rentanoo" style="width:100%; border:1px solid var(--line); border-radius:4px;">
-        </div>
-
-        <p class="mono" style="font-size:0.7rem; color:var(--slate-light); margin-top:1.4rem; margin-bottom:0.6rem;">BONUS — ÉTAT DES LIEUX DIGITALISÉ</p>
-        <p style="font-size:0.92rem; color:var(--slate); max-width:640px;">Départ et retour de véhicule directement depuis le téléphone. Une copie envoyée par email — qui fait foi en cas de litige.</p>
-        <p style="margin-top:0.6rem; font-size:0.92rem; color:var(--ink); font-weight:500; max-width:640px;">Plus besoin d'un logiciel à 200€/mois pour gérer son parc comme un pro. Une activité digitalisée, une image moderne pour le client.</p>
-        <img src="/images/rentanoo-workflow-etat-lieux.webp" alt="Workflow d'automatisation Rentanoo pour l'état des lieux digitalisé" style="margin-top:0.8rem; width:100%; max-width:640px; border:1px solid var(--line); border-radius:4px;">
-        <a href="https://tbsgzykqcksmqxpimwry.supabase.co/storage/v1/object/public/checkin-photos/resa_10012/documents/etat_des_lieux_depart_4e8683dc-018f-46c8-8b32-14ebd3bfafe0.pdf" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:0.4rem; margin-top:0.8rem; font-size:0.85rem; color:var(--ink); border-bottom:1px solid var(--ink);">
-          Voir un exemple d'état des lieux →
-        </a>
-
-        <p style="margin-top:1.4rem; font-weight:600; font-size:1rem; color:var(--ink);">Les chiffres parlent d'eux-même.</p>
-
-        <a href="https://rentanoo.com/" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:0.4rem; margin-top:1.4rem; font-size:0.85rem; color:var(--ink); border-bottom:1px solid var(--ink);">
-          Voir rentanoo.com →
-        </a>
-      </div>
-
-      <div class="case-card" style="grid-column:1/-1; margin-top:1.5rem;">
-        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-          <h3 style="font-size:1.1rem;">Correction automatique des tests de positionnement</h3>
-        </div>
-        <p class="coords mono" style="margin-top:0.3rem;">Cefora · Centre de formation</p>
-        <div style="margin-top:1.4rem; display:flex; flex-direction:column; gap:0.7rem; font-size:0.92rem; max-width:640px;">
-          <p><span style="color:var(--signal); font-weight:600;">Problème —</span> le test de positionnement, censé évaluer le niveau du candidat, restait souvent non corrigé par les commerciaux, faute de temps. Un test qui ne servait à rien.</p>
-          <p><span style="color:var(--signal); font-weight:600;">Solution —</span> à la candidature, le candidat reçoit un mail de bienvenue l'invitant à compléter son test de positionnement en ligne. La note est corrigée automatiquement.</p>
-        </div>
-
-        <div style="margin-top:1.2rem;">
-          <p style="font-size:0.92rem;"><span style="color:var(--signal); font-weight:600;">Résultat —</span> le commercial voit le résultat du candidat quasi instantanément.</p>
-          <p style="margin-top:0.8rem; font-family:'Space Grotesk',sans-serif; font-size:2rem; font-weight:600; color:var(--signal);">15h<span style="font-size:0.78rem; font-weight:400; color:var(--slate); margin-left:0.5rem; font-family:'IBM Plex Sans',sans-serif;">de copies en moins à corriger, chaque semaine</span></p>
-          <p class="mono" style="font-size:0.68rem; color:var(--slate-light); margin-top:1.1rem; margin-bottom:0.5rem;">L'AUTOMATISATION EN COULISSES</p>
-          <img src="/images/cefora-workflow-automatisation.webp" alt="Workflow d'automatisation Cefora : routage par formation, génération de documents, envoi automatique par email" style="width:100%; border:1px solid var(--line); border-radius:4px;">
-        </div>
-
-        <a href="https://cefora.re/" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:0.4rem; margin-top:1.2rem; font-size:0.85rem; color:var(--ink); border-bottom:1px solid var(--ink);">
-          Voir cefora.re →
-        </a>
-      </div>
-
-      <div class="case-card" style="grid-column:1/-1; margin-top:1.5rem;">
-        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
-          <h3 style="font-size:1.1rem;">Agent IA d'étude de marché — hébergement touristique</h3>
-        </div>
-        <p class="coords mono" style="margin-top:0.3rem;">Le Dimore del Salento · Appart-hôtel · Madirokely, Nosy Be</p>
-        <p style="margin-top:0.6rem; font-size:0.92rem; color:var(--slate);">Étude de marché et positionnement prix réalisés pour Le Dimore del Salento, appart-hôtel à Madirokely (Nosy Be).</p>
-
-        <div style="margin-top:1.4rem; display:flex; flex-direction:column; gap:0.7rem; font-size:0.92rem; max-width:640px;">
-          <p><span style="color:var(--signal); font-weight:600;">Problème —</span> lancer une annonce d'hébergement sans savoir où se positionner en prix. Une annonce neuve part avec zéro avis face à des concurrents établis (17 à 22 avis). Trop cher, on ne réserve pas ; trop bas, on laisse de l'argent sur la table.</p>
-          <p><span style="color:var(--signal); font-weight:600;">Solution —</span> un agent IA branché sur un connecteur Airbnb relève une trentaine d'annonces comparables réelles (même zone, même capacité, haute saison), calcule médiane et fourchette, identifie les concurrents directs, et contrôle lui-même la qualité de ses données — comparaison homogène « prix affiché vs prix affiché », vérifiée pour écarter tout biais.</p>
-          <p><span style="color:var(--signal); font-weight:600;">Résultat —</span> un rapport d'aide à la décision clair — positionnement chiffré, enjeu des premières réservations, trajectoire de prix par paliers liée au nombre d'avis, et une recommandation tranchée. La décision de prix est prise sur des faits.</p>
-        </div>
-
-        <div style="margin-top:1.4rem;">
-          <p class="mono" style="font-size:0.7rem; color:var(--slate-light); margin-bottom:0.8rem;">~30 ANNONCES ANALYSÉES · MÉDIANE 38 € VS NOTRE PRIX 46 € · CONCURRENT DIRECT À 22 AVIS</p>
-
-          <p style="font-size:0.88rem; color:var(--slate); margin-bottom:0.6rem;">Tableau de positionnement — où se situe l'annonce face au marché :</p>
-          <img src="/images/etude-marche-positionnement.webp" alt="Tableau de positionnement prix — étude de marché hébergement touristique Nosy Be" width="900" height="363" loading="lazy" style="width:100%; max-width:640px; border:1px solid var(--line); border-radius:4px; display:block;">
-
-          <p style="font-size:0.88rem; color:var(--slate); margin-top:1rem; margin-bottom:0.6rem;">Trajectoire de prix par paliers — liée à l'accumulation d'avis :</p>
-          <img src="/images/etude-marche-paliers.webp" alt="Tableau de paliers de prix par nombre d'avis — étude de marché hébergement Nosy Be" width="900" height="331" loading="lazy" style="width:100%; max-width:640px; border:1px solid var(--line); border-radius:4px; display:block;">
-
-          <p style="margin-top:0.8rem; font-size:0.8rem; color:var(--slate-light); font-style:italic;">Chiffres illustratifs — document de démonstration, méthode réelle.</p>
-        </div>
-
-        <div style="margin-top:1.4rem;">
-          <a href="/etude_marche_hebergement_demo.pdf" target="_blank" rel="noopener" class="btn btn-outline" style="font-size:0.88rem;">
-            Voir le rapport complet (PDF) →
-          </a>
-        </div>
-      </div>
-        </div>
-      </details>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============ 5. SOLUTIONS ============ -->
-<section id="solutions" style="background:var(--paper-dim);">
-  <div class="wrap">
-    <p class="eyebrow">12.8°S 45.2°E — MAYOTTE</p>
-    <h2 style="font-size:clamp(1.7rem, 3.6vw, 2.4rem); margin-top:1.2rem; max-width:600px;">
-      Des solutions concrètes pour développer votre entreprise.
-    </h2>
-
-    <div style="margin-top:3.5rem; position:relative;">
-      <div class="hairline" style="position:relative; margin-bottom:0;"></div>
-      <div style="display:grid; grid-template-columns:1fr; gap:2.5rem; margin-top:0;" class="md-grid-5">
-
-      <div style="position:relative; padding-top:1.6rem;">
-        <span style="position:absolute; top:-5px; left:0; width:9px; height:9px; border-radius:50%; background:var(--signal);"></span>
-        <p class="mono" style="font-size:0.75rem; color:var(--slate-light);">01</p>
-        <h3 style="font-size:1.25rem; margin-top:0.6rem;">Attirer plus de clients</h3>
-        <p style="margin-top:0.6rem; font-size:0.92rem; color:var(--slate); max-width:560px;">Transformez davantage de visiteurs et de prospects en clients grâce à des systèmes automatisés qui travaillent pour vous.</p>
-        <p style="margin-top:0.8rem; font-size:0.92rem; color:var(--ink);">Suivi, relances et qualification automatisés.</p>
-
-        <details>
-          <summary>Voir plus de cas concrets</summary>
-          <div style="margin-top:1rem; display:flex; flex-direction:column; gap:1.2rem;">
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light); margin-bottom:0.6rem;">EXEMPLES</p>
-              <ul style="list-style:none; display:flex; flex-direction:column; gap:0.4rem; font-size:0.88rem; color:var(--slate);">
-                <li>Relance automatique des prospects</li>
-                <li>Prise de rendez-vous automatisée</li>
-                <li>Qualification des demandes</li>
-                <li>Réponses instantanées aux prospects</li>
-                <li>Suivi commercial automatisé</li>
-              </ul>
-            </div>
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light); margin-bottom:0.6rem;">RÉSULTAT</p>
-              <ul style="list-style:none; display:flex; flex-direction:column; gap:0.4rem; font-size:0.88rem; color:var(--ink);">
-                <li>✓ Plus de prospects traités</li>
-                <li>✓ Plus de rendez-vous</li>
-                <li>✓ Plus d'opportunités commerciales</li>
-              </ul>
-            </div>
-          </div>
-        </details>
-      </div>
-
-      <div style="position:relative; padding-top:1.6rem;">
-        <span style="position:absolute; top:-5px; left:0; width:9px; height:9px; border-radius:50%; background:var(--signal);"></span>
-        <p class="mono" style="font-size:0.75rem; color:var(--slate-light);">02</p>
-        <h3 style="font-size:1.25rem; margin-top:0.6rem;">Gagner du temps sur les tâches répétitives</h3>
-        <p style="margin-top:0.6rem; font-size:0.92rem; color:var(--slate); max-width:560px;">Réduisez le temps consacré aux tâches administratives et concentrez-vous sur ce qui fait réellement avancer votre entreprise.</p>
-        <p style="margin-top:0.8rem; font-size:0.92rem; color:var(--ink);">Administration, reporting, saisies, documents.</p>
-
-        <details>
-          <summary>Voir plus de cas concrets</summary>
-          <div style="margin-top:1rem; display:flex; flex-direction:column; gap:1.2rem;">
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light); margin-bottom:0.6rem;">EXEMPLES</p>
-              <ul style="list-style:none; display:flex; flex-direction:column; gap:0.4rem; font-size:0.88rem; color:var(--slate);">
-                <li>Traitement des emails</li>
-                <li>Création de devis</li>
-                <li>Comptes-rendus automatiques</li>
-                <li>Classement documentaire</li>
-                <li>Suivi administratif</li>
-              </ul>
-            </div>
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light); margin-bottom:0.6rem;">RÉSULTAT</p>
-              <ul style="list-style:none; display:flex; flex-direction:column; gap:0.4rem; font-size:0.88rem; color:var(--ink);">
-                <li>✓ Plusieurs heures gagnées chaque semaine</li>
-                <li>✓ Moins de tâches manuelles</li>
-                <li>✓ Plus de temps pour développer votre activité</li>
-              </ul>
-            </div>
-          </div>
-        </details>
-      </div>
-
-      <div style="position:relative; padding-top:1.6rem;">
-        <span style="position:absolute; top:-5px; left:0; width:9px; height:9px; border-radius:50%; background:var(--signal);"></span>
-        <p class="mono" style="font-size:0.75rem; color:var(--slate-light);">03</p>
-        <h3 style="font-size:1.25rem; margin-top:0.6rem;">Répondre à vos clients 24h/24</h3>
-        <p style="margin-top:0.6rem; font-size:0.92rem; color:var(--slate); max-width:560px;">Ne perdez plus de demandes parce que vous êtes occupé, en rendez-vous, ou en dehors des horaires d'ouverture.</p>
-        <p style="margin-top:0.8rem; font-size:0.92rem; color:var(--ink);">Demandes fréquentes, qualification, support.</p>
-
-        <details>
-          <summary>Voir plus de cas concrets</summary>
-          <div style="margin-top:1rem; display:flex; flex-direction:column; gap:1.2rem;">
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light); margin-bottom:0.6rem;">EXEMPLES</p>
-              <ul style="list-style:none; display:flex; flex-direction:column; gap:0.4rem; font-size:0.88rem; color:var(--slate);">
-                <li>WhatsApp automatisé</li>
-                <li>Facebook Messenger</li>
-                <li>Chatbot site internet</li>
-                <li>Prise d'informations automatisée</li>
-                <li>Qualification des demandes</li>
-              </ul>
-            </div>
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light); margin-bottom:0.6rem;">RÉSULTAT</p>
-              <ul style="list-style:none; display:flex; flex-direction:column; gap:0.4rem; font-size:0.88rem; color:var(--ink);">
-                <li>✓ Réactivité immédiate</li>
-                <li>✓ Meilleure expérience client</li>
-                <li>✓ Plus de demandes traitées</li>
-              </ul>
-            </div>
-          </div>
-        </details>
-      </div>
-
-      <div style="position:relative; padding-top:1.6rem;">
-        <span style="position:absolute; top:-5px; left:0; width:9px; height:9px; border-radius:50%; background:var(--signal);"></span>
-        <p class="mono" style="font-size:0.75rem; color:var(--slate-light);">04</p>
-        <h3 style="font-size:1.25rem; margin-top:0.6rem;">Structurer et développer votre activité</h3>
-        <p style="margin-top:0.6rem; font-size:0.92rem; color:var(--slate); max-width:560px;">Mettez en place les outils adaptés à votre entreprise pour accompagner votre croissance.</p>
-        <p style="margin-top:0.8rem; font-size:0.92rem; color:var(--ink);">Plateforme, espace client, process digitalisés.</p>
-
-        <details>
-          <summary>Voir plus de cas concrets</summary>
-          <div style="margin-top:1rem; display:flex; flex-direction:column; gap:1.2rem;">
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light); margin-bottom:0.6rem;">EXEMPLES</p>
-              <ul style="list-style:none; display:flex; flex-direction:column; gap:0.4rem; font-size:0.88rem; color:var(--slate);">
-                <li>CRM sur mesure</li>
-                <li>Plateforme de réservation</li>
-                <li>Espace client</li>
-                <li>Gestion des dossiers</li>
-                <li>Suivi d'activité</li>
-              </ul>
-            </div>
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light); margin-bottom:0.6rem;">RÉSULTAT</p>
-              <ul style="list-style:none; display:flex; flex-direction:column; gap:0.4rem; font-size:0.88rem; color:var(--ink);">
-                <li>✓ Activité mieux organisée</li>
-                <li>✓ Processus centralisés</li>
-                <li>✓ Entreprise plus facile à faire grandir</li>
-              </ul>
-            </div>
-          </div>
-        </details>
-      </div>
-
-      <div style="position:relative; padding-top:1.6rem;">
-        <span style="position:absolute; top:-5px; left:0; width:9px; height:9px; border-radius:50%; background:var(--signal);"></span>
-        <p class="mono" style="font-size:0.75rem; color:var(--slate-light);">05</p>
-        <h3 style="font-size:1.25rem; margin-top:0.6rem;">Produire plus de contenu en moins de temps</h3>
-        <p style="margin-top:0.6rem; font-size:0.92rem; color:var(--slate); max-width:560px;">Communiquez régulièrement sans passer des heures sur les réseaux sociaux.</p>
-        <p style="margin-top:0.8rem; font-size:0.92rem; color:var(--ink);">Publications, visuels et vidéos automatisés.</p>
-
-        <details>
-          <summary>Voir plus de cas concrets</summary>
-          <div style="margin-top:1rem; display:flex; flex-direction:column; gap:1.2rem;">
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light); margin-bottom:0.6rem;">EXEMPLES</p>
-              <ul style="list-style:none; display:flex; flex-direction:column; gap:0.4rem; font-size:0.88rem; color:var(--slate);">
-                <li>Publications Facebook</li>
-                <li>Contenus LinkedIn</li>
-                <li>Visuels publicitaires</li>
-                <li>Vidéos promotionnelles</li>
-                <li>Contenus marketing</li>
-              </ul>
-            </div>
-            <div>
-              <p class="mono" style="font-size:0.68rem; color:var(--slate-light); margin-bottom:0.6rem;">RÉSULTAT</p>
-              <ul style="list-style:none; display:flex; flex-direction:column; gap:0.4rem; font-size:0.88rem; color:var(--ink);">
-                <li>✓ Communication plus régulière</li>
-                <li>✓ Plus de visibilité</li>
-                <li>✓ Gain de temps important</li>
-              </ul>
-            </div>
-          </div>
-        </details>
-      </div>
-
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 6. QUI JE SUIS ============ -->
-<section id="profil">
-  <div class="wrap" style="max-width:760px;">
-    <p class="eyebrow">PROFIL</p>
-    <h2 style="font-size:clamp(1.7rem, 3.6vw, 2.4rem); margin-top:1.2rem;">
-      Un entrepreneur avant d'être consultant.
-    </h2>
-    <div style="margin-top:2rem; display:flex; flex-direction:column; gap:1.2rem; font-size:1.02rem; color:var(--slate);">
-      <p><strong style="color:var(--ink);">Christopher Techer</strong> — entrepreneur, développeur et spécialiste de l'automatisation par l'intelligence artificielle. J'accompagne les entreprises structurées qui veulent identifier où l'IA s'applique réellement chez elles, sans détour par la technique.</p>
-      <p>Avant l'IA, j'étais développeur commercial — prospection, négociation, gestion d'entreprise. J'ai monté la franchise ADA Location à Mayotte de A à Z, dirigé mon propre business pendant 5 ans, puis relancé la marque Oasis à Mayotte pour le groupe Sogerep, à La Réunion.</p>
-      <p>C'est à ce moment que j'ai compris : un développeur commercial classique doit aujourd'hui intégrer l'automatisation et l'IA pour aller plus loin, plus vite. Je m'y suis formé.</p>
-      <p style="font-weight:500; color:var(--ink);">Avant tout, je reste un développeur commercial terrain — 15 ans d'expérience dans le développement d'entreprise à La Réunion, Mayotte et Madagascar.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 7. CTA FINAL + OBJECTIONS ============ -->
-<section id="cta-final" style="background:var(--ink); color:var(--paper); position:relative; overflow:hidden;">
-  <svg class="chart-line" viewBox="0 0 1200 500" preserveAspectRatio="none" style="opacity:0.35;">
-    <path d="M 60 80 Q 380 160 600 260 T 1140 440" fill="none" stroke="#3A4668" stroke-width="1.2" stroke-dasharray="2 7"/>
-  </svg>
-  <div class="wrap" style="position:relative;">
-    <div style="max-width:620px;">
-      <p class="eyebrow">PROCHAINE ÉTAPE</p>
-      <h2 style="font-size:clamp(1.8rem, 3.8vw, 2.6rem); margin-top:1.2rem;">
-        Et si on identifiait ensemble les opportunités de votre entreprise ?
-      </h2>
-      <p style="margin-top:1.2rem; color:#C5CCDE;">
-        Réservez votre audit gratuit et repartez avec un plan d'action concret.
-      </p>
-      <div style="margin-top:2rem; display:flex; flex-wrap:wrap; gap:1rem;">
-        <a id="contact" href="mailto:contact@expertia-oi.com" class="btn btn-signal">Nous écrire</a>
-        <a href="[LIEN_CALENDLY_A_REMPLACER]" class="btn btn-outline-dark">Réserver un audit gratuit</a>
-      </div>
-    </div>
-
-    <div class="hairline-dark" style="margin-top:4rem; padding-top:3rem; display:grid; grid-template-columns:1fr; gap:2.2rem;" class="md-grid-3">
-      <div>
-        <p class="mono" style="font-size:0.78rem; color:var(--signal); margin-bottom:0.6rem;">COMBIEN ÇA COÛTE ?</p>
-        <p style="font-size:0.92rem; color:#C5CCDE;">200€/jour (25€/h). L'audit gratuit permet d'estimer le nombre de jours nécessaires à votre projet — vous payez le temps réel, pas une fourchette vague.</p>
-      </div>
-      <div>
-        <p class="mono" style="font-size:0.78rem; color:var(--signal); margin-bottom:0.6rem;">COMBIEN DE TEMPS POUR UN RÉSULTAT ?</p>
-        <p style="font-size:0.92rem; color:#C5CCDE;">Quelques jours pour une automatisation simple, quelques semaines pour un projet plus structurant. L'audit donne un délai précis, pas une estimation à l'aveugle.</p>
-      </div>
-      <div>
-        <p class="mono" style="font-size:0.78rem; color:var(--signal); margin-bottom:0.6rem;">MON ENTREPRISE EST-ELLE ADAPTÉE ?</p>
-        <p style="font-size:0.92rem; color:#C5CCDE;">Si vous avez déjà une équipe et des process en place, oui. Plus votre activité est structurée, plus l'IA a de matière à transformer.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FOOTER ============ -->
-<footer class="hairline" style="background:var(--paper-dim);">
-  <div class="wrap" style="padding-top:3.5rem; padding-bottom:3.5rem;">
-    <div style="display:grid; grid-template-columns:1fr; gap:2.5rem;" class="md-grid-4">
-      <div>
-        <img src="/images/logo-expertia-footer.webp" alt="Expertia — Consultant IA & automatisation, Océan Indien" style="height:24px; width:auto;">
-        <p style="margin-top:0.6rem; font-size:0.85rem; color:var(--slate);">Consultant IA &amp; automatisation<br>Réunion · Madagascar · Maurice · Mayotte</p>
-      </div>
-      <div>
-        <p class="mono" style="font-size:0.72rem; color:var(--slate-light); margin-bottom:0.8rem;">NAVIGATION</p>
-        <ul style="list-style:none; display:flex; flex-direction:column; gap:0.5rem; font-size:0.88rem;">
-          <li><a href="#constat">Le constat</a></li>
-          <li><a href="#methode">Méthode</a></li>
-          <li><a href="#preuve">Résultats</a></li>
-          <li><a href="#solutions">Solutions</a></li>
-        </ul>
-      </div>
-      <div>
-        <p class="mono" style="font-size:0.72rem; color:var(--slate-light); margin-bottom:0.8rem;">TERRITOIRES</p>
-        <ul style="list-style:none; display:flex; flex-direction:column; gap:0.5rem; font-size:0.88rem;">
-          <li><a href="/consultant-ia-maurice.html">Consultant IA Maurice</a></li>
-          <li><a href="/consultant-ia-mayotte.html">Consultant IA Mayotte</a></li>
-        </ul>
-      </div>
-      <div>
-        <p class="mono" style="font-size:0.72rem; color:var(--slate-light); margin-bottom:0.8rem;">COORDONNÉES</p>
-        <ul style="list-style:none; display:flex; flex-direction:column; gap:0.5rem; font-size:0.88rem;">
-          <li><a href="mailto:contact@expertia-oi.com">contact@expertia-oi.com</a></li>
-        </ul>
-      </div>
-      <div>
-        <p class="mono" style="font-size:0.72rem; color:var(--slate-light); margin-bottom:0.8rem;">LÉGAL</p>
-        <ul style="list-style:none; display:flex; flex-direction:column; gap:0.5rem; font-size:0.88rem;">
-          <li><a href="#" class="placeholder">Mentions légales</a></li>
-          <li><a href="#" class="placeholder">Politique de confidentialité</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="hairline" style="margin-top:2.5rem; padding-top:1.5rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; font-size:0.78rem; color:var(--slate-light);">
-      <p>© 2026 Expertia</p>
-      <p class="mono">RÉUNION · MADAGASCAR · MAURICE · MAYOTTE</p>
-    </div>
-  </div>
-</footer>
-
-<style>
-  @media(min-width:768px){
-    .md-nav{ display:flex !important; }
-    .md-grid-2{ grid-template-columns:1fr 1fr !important; }
-    .md-grid-3{ grid-template-columns:1fr 1fr 1fr !important; }
-    .md-grid-4{ grid-template-columns:1fr 1fr 1fr 1fr !important; }
-    .md-grid-5{ grid-template-columns:1fr 1fr 1fr 1fr 1fr !important; }
-  }
-</style>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Expertia",
-  "description": "Consultant IA et automatisation pour entreprises structurées de l'Océan Indien.",
-  "url": "https://expertia-oi.com/",
-  "areaServed": ["La Réunion", "Madagascar", "Maurice", "Mayotte"],
-  "email": "contact@expertia-oi.com"
+@font-face{font-family:SG;src:url(/vitrine/f/sg.woff2);font-weight:500 700;font-display:swap}
+@font-face{font-family:PX;src:url(/vitrine/f/plex1.woff2);font-weight:400 600;font-display:swap}
+:root{color-scheme:light;--ink:#0b1320;--paper:#f5f6f4;--sheet:#fff;--or:#ff5a1f;--soft:#525c69;--line:#cfd5da}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--sheet);color:var(--ink);font:17px/1.5 PX,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:SG,system-ui,sans-serif;line-height:1.05;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,12.5vw,104px);font-weight:700}
+h2{font-size:clamp(32px,7vw,56px);font-weight:700}
+h3{font-size:22px;letter-spacing:-.015em}
+p{margin:0;max-width:56ch}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #1457d9;outline-offset:3px}
+.w{max-width:1240px;margin:0 auto;padding-inline:16px}
+header .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+.mk{display:flex;align-items:center;gap:10px;font:600 19px/1 SG,sans-serif;letter-spacing:.09em;color:var(--ink);text-decoration:none;min-height:44px}
+.mk img{width:34px}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:6px;background:var(--or);color:var(--ink);font:600 17px/1.2 PX,sans-serif;text-decoration:none}
+.b:hover{background:#ff7441}
+.b.k{background:var(--ink);color:#fff}
+.hero{padding-block:20px 22px}
+.hero p{margin-top:14px;font-size:clamp(18px,2.2vw,23px);line-height:1.4}
+.bar{position:sticky;top:0;z-index:5;background:var(--sheet);border-block:1px solid var(--line)}
+.bar .w{display:flex;gap:6px;overflow-x:auto;padding-block:8px;scrollbar-width:none}
+.bar button{flex:none;min-height:44px;padding:0 15px;border:1px solid var(--line);border-radius:6px;background:#fff;font-weight:600;font-size:15.5px}
+.bar button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+/* la planche : chaque pièce garde ses repères de coupe */
+.g{display:flex;gap:26px;padding-block:26px;align-items:flex-start}
+.g>div{flex:1}
+.c{position:relative;margin:0 0 26px;display:block;width:100%;padding:0;border:0;background:none;text-align:left}
+.c::before,.c::after,.c i::before,.c i::after{content:"";position:absolute;width:9px;height:9px;pointer-events:none}
+.c::before{left:-10px;top:-10px;border-right:1px solid #8d97a1;border-bottom:1px solid #8d97a1}
+.c::after{right:-10px;top:-10px;border-left:1px solid #8d97a1;border-bottom:1px solid #8d97a1}
+.c i::before{left:-10px;bottom:-10px;border-right:1px solid #8d97a1;border-top:1px solid #8d97a1}
+.c i::after{right:-10px;bottom:-10px;border-left:1px solid #8d97a1;border-top:1px solid #8d97a1}
+.c img{width:100%;object-fit:cover;object-position:top;background:var(--paper)}
+.c .pl{position:absolute;left:10px;bottom:10px;height:36px;padding:0 12px 0 10px;border-radius:5px;background:var(--ink);color:#fff;font-weight:600;font-size:14px;display:flex;align-items:center;gap:7px}
+.c .ok{position:absolute;right:10px;top:10px;width:36px;height:36px;border-radius:50%;background:var(--or);display:none;place-items:center}
+.c.on .ok{display:grid}.c.on img{outline:4px solid var(--or);outline-offset:-4px}
+.pa{background:var(--paper);padding-block:64px}
+.se{padding-block:64px}
+.se p.l,.pa p.l{margin-top:12px;font-size:18px;color:var(--soft)}
+.ev{display:grid;gap:44px;margin-top:34px}
+.ev figure{margin:0}
+.st{display:grid;grid-auto-flow:column;grid-auto-columns:min(74vw,350px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-block:14px 8px}
+.st>div{scroll-snap-align:start}
+.st .im{aspect-ratio:4/3;background:#fff;display:grid;place-items:center;overflow:hidden}
+.st .im img{width:100%;height:100%;object-fit:cover}
+.st .im.n img{object-fit:contain}
+.st b{display:block;margin-top:10px;font-family:SG;font-size:19px}
+.st span{font-size:15.5px;color:var(--soft)}
+.az{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.az figure{margin:0;background:var(--paper);display:flex;flex-direction:column}
+.az .im{aspect-ratio:1;overflow:hidden}.az img{width:100%;height:100%;object-fit:cover;object-position:top}
+.az figure:nth-child(2) img{object-fit:contain;background:#fff}.az figcaption{padding:10px 12px;font-weight:600}
+.tr{display:grid;gap:14px;margin-top:28px}
+.tr a{display:grid;grid-template-columns:88px 1fr;gap:16px;align-items:center;color:inherit;text-decoration:none;background:#fff;padding:14px}
+.tr img{width:88px;height:88px;object-fit:cover;border-radius:18px}
+.tr b{font:700 23px/1.1 SG,sans-serif}.tr u{font-size:15.5px}
+.dv{background:var(--ink);color:#fff;padding-block:64px 72px}
+.dv p{color:#d3d9e0;margin-top:12px}
+.ch{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 20px;padding:0;border:0}
+.ch legend{padding:0 0 12px;font-weight:600}
+.ch label{position:relative;display:flex;align-items:center;min-height:48px;padding:0 16px;border:1px solid #66717f;border-radius:6px;font-weight:600;cursor:pointer}
+.ch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.ch label:has(:checked){background:#fff;color:var(--ink);border-color:#fff}
+.ch label:has(:focus-visible){outline:3px solid #8fb5ff;outline-offset:3px}
+.dv .f{display:grid;gap:8px;font-weight:600}
+.dv input[type=text]{min-height:52px;padding:0 14px;border:1px solid #66717f;border-radius:6px;background:#fff;color:var(--ink);font-size:17px;width:100%}
+.ms{margin:22px 0;padding:16px 18px;background:#dcf8c6;color:#10201a;border-radius:10px 10px 10px 2px;font-size:16.5px;white-space:pre-line;overflow-wrap:anywhere}
+.nt{display:none;margin-top:16px;padding:14px 16px;background:#ffc72c;color:var(--ink);border-radius:6px}
+.dg{display:grid;gap:28px}
+footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
+footer{background:var(--ink);color:#d3d9e0;border-top:1px solid #333d4a;padding:24px 0 34px;font-size:15.5px}
+.ft{position:fixed;inset:auto 0 0;z-index:6;background:#fff;border-top:1px solid var(--line);padding:10px 16px}
+.ft .b{width:100%;max-width:520px;margin:auto;display:flex}
+dialog{border:0;padding:0;width:min(940px,100%);max-width:100%;max-height:100dvh;margin:auto;background:#fff;color:var(--ink)}
+dialog::backdrop{background:rgba(11,19,32,.86)}
+.dl{display:grid}
+.dl .im{background:var(--paper);display:grid;place-items:center}
+.dl .im>*{max-height:62dvh;width:auto}
+.dl .tx{padding:18px 18px 22px;display:grid;gap:12px;align-content:center}
+.dl .tx p{color:var(--soft)}
+.rw{display:flex;flex-wrap:wrap;gap:10px}.rw .b{flex:1 1 200px}
+.gh{background:#fff;border:1px solid var(--line)}.gh:hover{background:var(--paper)}
+@media(min-width:760px){
+ .g{gap:34px}.c{margin-bottom:34px}
+ .az{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .tr{grid-template-columns:repeat(3,1fr)}
+ .dg{grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+ .dl{grid-template-columns:3fr 2fr}.dl .im>*{max-height:84dvh}
+ .hero{padding-block:36px 32px}
 }
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Combien ça coûte ?",
-      "acceptedAnswer": { "@type": "Answer", "text": "200€/jour (25€/h). L'audit gratuit permet d'estimer le nombre de jours nécessaires à votre projet — vous payez le temps réel, pas une fourchette vague." }
-    },
-    {
-      "@type": "Question",
-      "name": "Combien de temps pour un résultat ?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Quelques jours pour une automatisation simple, quelques semaines pour un projet plus structurant. L'audit donne un délai précis, pas une estimation à l'aveugle." }
-    },
-    {
-      "@type": "Question",
-      "name": "Mon entreprise est-elle adaptée ?",
-      "acceptedAnswer": { "@type": "Answer", "text": "Si vous avez déjà une équipe et des process en place, oui. Plus votre activité est structurée, plus l'IA a de matière à transformer." }
-    }
-  ]
-}
-</script>
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#pieces{scroll-margin-top:0}html{scroll-padding-top:0}
+</style></head><body>
+<header><div class="w"><a class="mk" href="#haut"><img src="/vitrine/i/x.webp" alt="" width="200" height="147">EXPERTIA</a></div></header>
+<main id="haut">
+<noscript><p class="w">Activez JavaScript pour voir les créations.</p></noscript>
+<section class="hero w"><h1>Tout ça, c’est nous.</h1><p>Logo, tee-shirt, flyer, film, site, appli : on a tout fait pour nos trois marques. On peut le faire pour la vôtre.</p></section>
+<section id="pieces" aria-label="Nos créations"><nav class="bar" aria-label="Choisir un type de création"><div class="w" id="fl"></div></nav>
+<div class="w"><div class="g" id="g" aria-live="polite"></div></div></section>
 
-</body>
-</html>
-<!-- netlify deploy test -->
+<section class="pa"><div class="w"><h2>Un logo, ça se cherche</h2><p class="l">Le bon arrive rarement du premier coup. Voici les étapes des nôtres.</p><div class="ev" id="ev"></div></div></section>
+
+<section class="se"><div class="w"><h2>Une marque, du logo à l’appli</h2><p class="l">Taxi Food, livraison de repas et tuk-tuk à Nosy Be. Tout ce que le client voit vient de chez nous.</p><div class="az" id="az"></div></div></section>
+
+<section class="pa"><div class="w"><h2>Trois marques, les nôtres</h2><p class="l">Taxi Food, Rentanoo et DistriPro nous appartiennent. On s’en sert tous les jours, vous pouvez les essayer.</p><div class="tr">
+<a href="https://taxifoodnosybe.com"><img src="/vitrine/i/ltf-f.webp" alt="" loading="lazy"><span><b>Taxi Food</b><br>Repas et tuk-tuk<br><u>taxifoodnosybe.com</u></span></a>
+<a href="https://rentanoo.com"><img src="/vitrine/i/ico-r.webp" alt="" loading="lazy"><span><b>Rentanoo</b><br>Séjours et locations<br><u>rentanoo.com</u></span></a>
+<a href="https://distripro207.com"><img src="/vitrine/i/ico-d.webp" alt="" loading="lazy"><span><b>DistriPro</b><br>Emballages pour les pros<br><u>distripro207.com</u></span></a></div></div></section>
+
+<section class="dv" id="devis"><div class="w dg"><div><h2>Votre devis en un message</h2><p>Cochez ce qu’il vous faut. Le message s’écrit tout seul, vous l’envoyez sur WhatsApp.</p>
+<fieldset class="ch" id="ch"><legend>Il me faut</legend></fieldset>
+<label class="f" for="act">Votre activité<input type="text" id="act" autocomplete="organization" maxlength="80" placeholder="Restaurant, hôtel, boutique…"></label></div>
+<div><b>Le message</b><div class="ms" id="ms"></div><button class="b" id="go" style="width:100%">Envoyer sur WhatsApp</button><div class="nt" id="nt" role="status">Aperçu : le numéro WhatsApp reste à choisir. Ensuite, ce bouton ouvrira WhatsApp avec ce message déjà écrit.</div></div></div></section>
+</main>
+<footer><div class="w">Expertia, Nosy Be, Madagascar<br><a href="/conseil-ia.html">Conseil en IA et automatisation</a></div></footer>
+<div class="ft"><a class="b" href="#devis" id="ft">Demander un devis</a></div>
+<dialog id="d" aria-labelledby="dt"><div class="dl"><div class="im" id="di"></div><div class="tx"><h3 id="dt"></h3><p id="dp"></p><div class="rw"><button class="b" id="dw"></button><button class="b gh" id="dx">Fermer</button></div></div></div></dialog>
+<script>
+{
+// Numéro WhatsApp d'Expertia, chiffres seuls avec l'indicatif (ex. 261...). Vide = le bouton n'ouvre rien.
+const WA='';
+const T={logo:'Logo',print:'Flyer, carte, affiche',wear:'Tee-shirt, casquette',social:'Réseaux sociaux',film:'Film',site:'Site web',app:'Application'};
+const P=[
+['tee','wear','Tee-shirt d’équipe','Taxi Food',900,1053],
+['v-pasdappli','film','Pas d’appli, pas de souci','Taxi Food',600,1066,'pasdappli',18],
+['maki','logo','Maki, la mascotte','Taxi Food',700,700],
+['flyer-rentanoo','print','Flyer A5','Rentanoo',900,1260],
+['ltf-f','logo','Logo en service','Taxi Food',640,640],
+['v-ile','film','Une île en 3D','Rentanoo',600,1066,'ile',42],
+['site-tf','site','Site en quatre langues','Taxi Food',790,738],
+['cartes','print','Cartes avis Google et ambassadeur','Taxi Food',900,1186],
+['app-d1','app','Appli de commande','DistriPro',560,1217],
+['pub-r','social','Publicité Facebook','Rentanoo',900,900],
+['v-tuktuk','film','Le tuk-tuk dans l’appli','Taxi Food',600,1066,'tuktuk',41],
+['catalogue','print','Catalogue produits','DistriPro',900,1273],
+['maki-r','social','Carrousel pour les restaurateurs','Taxi Food',900,1125],
+['casquettes','wear','Casquettes d’équipe','Taxi Food',1100,313],
+['lr3','logo','Logo en service','Rentanoo',800,500],
+['site-r','site','Site de réservation','Rentanoo',1200,752],
+['icones','app','Icônes dessinées pour l’appli','Taxi Food',800,800],
+['app-r1','app','Appli d’excursions','Rentanoo',560,1217],
+['v-distripro','film','Présentation de l’appli','DistriPro',600,1066,'distripro',42],
+['partenaire','social','Recherche de partenaires','Rentanoo',900,900],
+['pub-tf','social','Publicité livraison','Taxi Food',900,1125],
+['v-sejour','film','Ton séjour à Nosy Be','Rentanoo',600,1066,'sejour',21],
+['site-d','site','Boutique en ligne','DistriPro',1200,752],
+['maki-poses','logo','Maki dans toutes ses poses','Taxi Food',1200,1000],
+['app-tf','app','Accueil en quatre langues','Taxi Food',560,1212],
+['resto-r','social','Mode d’emploi en images','Taxi Food',900,1125],
+['flyer-rv','print','Flyer recto verso','Rentanoo',1200,815],
+['v-langue','film','Dans ta langue','Taxi Food',600,1066,'langue',16],
+['quads','social','Bannière quads','Rentanoo',1000,525],
+['m-d','site','La boutique sur téléphone','DistriPro',460,995],
+['ltf-styles','logo','Huit variantes de couleur','Taxi Food',1200,720],
+['app-r2','app','Fiche excursion','Rentanoo',560,1217],
+['ban-r','social','Bannière du Play Store','Rentanoo',1000,488],
+['app-d2','app','Liste d’achats conseillée','DistriPro',560,1217],
+['m-tf','site','Le site sur téléphone','Taxi Food',460,995]];
+const E=[['Rentanoo',[['lr1','Novembre 2025','La vague et la voiture'],['lr1c','Novembre 2025','Le R fait son entrée'],['lr2','Juin 2026','Un rond, cinq métiers'],['lr3b','Octobre 2026','Quatre pistes comparées'],['lr3','Aujourd’hui','Un r et un soleil']]],
+['Taxi Food',[['ltf1','Août 2026','Le scooter pizza'],['ltf2','Août 2026','La toque qui roule'],['ltf3','Août 2026','Le badge'],['ltf4','Août 2026','La flamme'],['ltf-b','Novembre 2026','On repart du volant'],['ltf-f','Aujourd’hui','La cloche et le lumineux de taxi']]]];
+const Z=[['ltf-f','Le logo'],['maki','La mascotte'],['tee','La tenue'],['cartes','Les cartes'],['maki-r','Les visuels'],['v-pasdappli','Les films'],['m-tf','Le site'],['app-tf','L’appli']];
+const $=i=>document.getElementById(i),play='<svg width="13" height="15" viewBox="0 0 13 15" aria-hidden="true"><path fill="#fff" d="M0 0l13 7.5L0 15z"/></svg>',tick='<svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path fill="none" stroke="#0b1320" stroke-width="3" d="M1.5 7l5 5L16.5 2"/></svg>';
+const sel=new Set();let cur=0,flt='';
+const act=$('act');
+$('fl').innerHTML=[['','Tout'],...Object.entries(T)].map(([k,v])=>`<button data-f="${k}" aria-pressed="${!k}">${v}</button>`).join('');
+$('ch').insertAdjacentHTML('beforeend',Object.entries(T).map(([k,v])=>`<label for="n-${k}"><input type="checkbox" id="n-${k}" value="${k}">${v}</label>`).join(''));
+$('ev').innerHTML=E.map(([n,s])=>`<figure><h3>${n}</h3><div class="st" tabindex="0" aria-label="Évolution du logo ${n}">${s.map(([i,d,t])=>`<div><div class="im ${/^l(r[123]b?c?|tf-b)$/.test(i)&&i!='lr3'?'n':''}"><img loading="lazy" src="/vitrine/i/${i}.webp" alt="Logo ${n}, ${d}"></div><b>${d}</b><span>${t}</span></div>`).join('')}</div></figure>`).join('');
+$('az').innerHTML=Z.map(([i,t])=>`<figure><div class="im"><img loading="lazy" src="/vitrine/i/${i}.webp" alt=""></div><figcaption>${t}</figcaption></figure>`).join('');
+const card=(p,k)=>`<button class="c${sel.has(k)?' on':''}" data-k="${k}" aria-label="${p[2]}, ${p[3]}${p[6]?', film de '+p[7]+' secondes':''}"><i></i><img ${k>7?'loading="lazy"':''} src="/vitrine/t/${p[0]}.webp" style="aspect-ratio:${p[4]}/${Math.min(p[5],p[4]*1.6)}" alt="">${p[6]?`<span class="pl">${play}${p[7]} s</span>`:''}<span class="ok">${tick}</span></button>`;
+const cols=()=>innerWidth<760?2:innerWidth<1080?3:4;let nc=0;
+const draw=()=>{nc=cols();const H=Array(nc).fill(0),C=H.map(()=>'');P.forEach((p,k)=>{if(flt&&p[1]!=flt)return;const j=H.indexOf(Math.min(...H));H[j]+=Math.min(p[5]/p[4],1.6)+.15;C[j]+=card(p,k)});$('g').innerHTML=C.map(c=>`<div>${c}</div>`).join('')};
+addEventListener('resize',()=>{if(cols()!=nc)draw()});
+const need=()=>Object.keys(T).filter(k=>$('n-'+k).checked);
+const msg=()=>{const n=need().map(k=>T[k].toLowerCase()),s=[...sel].map(k=>`« ${P[k][2]} » (${P[k][3]})`),a=act.value.trim();
+ return 'Bonjour Expertia,\n'+(n.length?'Il me faut : '+n.join(' ; ')+'.':'Je voudrais un devis.')+(s.length?'\nJ’ai aimé '+s.join(', ')+'.':'')+(a?'\nMon activité : '+a+'.':'')+''+(n.length||s.length?'\nPouvez-vous me faire un devis ?':'')};
+const sync=()=>{$('ms').textContent=msg();const n=sel.size;$('ft').textContent=n?`Demander un devis (${n} pièce${n>1?'s':''} choisie${n>1?'s':''})`:'Demander un devis';$('nt').style.display='none'};
+$('fl').onclick=e=>{const b=e.target.closest('button');if(!b)return;flt=b.dataset.f;for(const x of $('fl').children)x.setAttribute('aria-pressed',x==b);draw();const y=$('fl').getBoundingClientRect().top;if(y<=8)$('pieces').scrollIntoView();b.scrollIntoView({inline:'center',block:'nearest'})};
+const lab=()=>{$('dw').textContent=sel.has(cur)?'Retirer de ma demande':'Je veux ça pour moi'};
+$('g').onclick=e=>{const b=e.target.closest('.c');if(!b)return;cur=+b.dataset.k;const p=P[cur];$('di').innerHTML=p[6]?`<video controls playsinline preload="none" poster="/vitrine/i/${p[0]}.webp" src="/vitrine/v/${p[6]}.mp4" width="480" height="854"></video>`:`<img src="/vitrine/i/${p[0]}.webp" alt="${p[2]}">`;$('dt').textContent=p[2];$('dp').textContent=T[p[1]]+', pour notre marque '+p[3];lab();$('d').showModal();const v=$('di').querySelector('video');if(v)v.play().catch(()=>{})};
+$('dw').onclick=()=>{const k=P[cur][1];if(sel.has(cur)){sel.delete(cur);if(![...sel].some(i=>P[i][1]==k))$('n-'+k).checked=false}else{sel.add(cur);$('n-'+k).checked=true}draw();sync();$('d').close()};
+$('dx').onclick=()=>$('d').close();
+$('d').onclick=e=>{if(e.target==$('d'))$('d').close()};
+$('d').addEventListener('close',()=>{$('di').innerHTML='';document.querySelector(`[data-k="${cur}"]`)?.focus({preventScroll:true})});
+$('ch').onchange=sync;act.oninput=sync;$('go').onclick=()=>{if(!WA){$('nt').style.display='block';return}location.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg())};
+const start=()=>{draw();sync()};
+start();
+}
+</script></body></html>
