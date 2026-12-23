@@ -1,5 +1,134 @@
 <!DOCTYPE html>
-<html lang="fr"><head><meta charset="utf-8"><title>DistriPro, l’appli | Expertia</title><meta name="description" content="L’appli où les restaurants de Nosy Be commandent emballages, frites fraîches et légumes."><link rel="canonical" href="https://expertia-oi.com/distripro.html"><meta property="og:title" content="DistriPro, l’appli | Expertia"><meta property="og:description" content="L’appli où les restaurants de Nosy Be commandent emballages, frites fraîches et légumes."><meta property="og:type" content="website"><meta property="og:url" content="https://expertia-oi.com/distripro.html"><meta property="og:image" content="https://expertia-oi.com/vitrine/partage.jpg"><meta name="theme-color" content="#ffffff"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/vitrine/icone.png"><link rel="apple-touch-icon" href="/vitrine/icone.png"><link rel="preload" href="/vitrine/f/sg.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/vitrine/style.css"><style>
+<html lang="fr"><head><meta charset="utf-8"><title>DistriPro, l’appli | Expertia</title><meta name="description" content="L’appli où les restaurants de Nosy Be commandent emballages, frites fraîches et légumes."><link rel="canonical" href="https://expertia-oi.com/distripro.html"><meta property="og:title" content="DistriPro, l’appli | Expertia"><meta property="og:description" content="L’appli où les restaurants de Nosy Be commandent emballages, frites fraîches et légumes."><meta property="og:type" content="website"><meta property="og:url" content="https://expertia-oi.com/distripro.html"><meta property="og:image" content="https://expertia-oi.com/vitrine/partage.jpg"><meta name="theme-color" content="#ffffff"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/vitrine/icone.png"><link rel="apple-touch-icon" href="/vitrine/icone.png"><link rel="preload" href="/vitrine/f/sg.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:SG;src:url(/vitrine/f/sg.woff2);font-weight:500 700;font-display:swap}
+@font-face{font-family:PX;src:url(/vitrine/f/plex1.woff2);font-weight:400 600;font-display:swap}
+:root{color-scheme:light;--ink:#0b1320;--paper:#f5f6f4;--sheet:#fff;--or:#ff5a1f;--soft:#525c69;--line:#cfd5da}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--sheet);color:var(--ink);font:17px/1.5 PX,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+img,video{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:SG,system-ui,sans-serif;line-height:1.05;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,12.5vw,104px);font-weight:700}
+h2{font-size:clamp(32px,7vw,56px);font-weight:700}
+h3{font-size:22px;letter-spacing:-.015em}
+p{margin:0;max-width:56ch}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #1457d9;outline-offset:3px}
+.w{max-width:1240px;margin:0 auto;padding-inline:16px}
+header .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+.mk{display:flex;align-items:center;gap:10px;font:600 19px/1 SG,sans-serif;letter-spacing:.09em;color:var(--ink);text-decoration:none;min-height:44px}
+.mk img{width:34px}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:0;border-radius:6px;background:var(--or);color:var(--ink);font:600 17px/1.2 PX,sans-serif;text-decoration:none}
+.b:hover{background:#ff7441}
+.b.k{background:var(--ink);color:#fff}
+.hero{padding-block:20px 22px}
+.hero p{margin-top:14px;font-size:clamp(18px,2.2vw,23px);line-height:1.4}
+.bar{position:sticky;top:0;z-index:5;background:var(--sheet);border-block:1px solid var(--line)}
+.bar .w{display:flex;gap:6px;overflow-x:auto;padding-block:8px;scrollbar-width:none}
+.bar button{flex:none;min-height:44px;padding:0 15px;border:1px solid var(--line);border-radius:6px;background:#fff;font-weight:600;font-size:15.5px}
+.bar button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+/* la planche : chaque pièce garde ses repères de coupe */
+.g{display:flex;gap:26px;padding-block:26px;align-items:flex-start}
+.g>div{flex:1}
+.c{position:relative;margin:0 0 26px;display:block;width:100%;padding:0;border:0;background:none;text-align:left}
+.c::before,.c::after,.c i::before,.c i::after{content:"";position:absolute;width:9px;height:9px;pointer-events:none}
+.c::before{left:-10px;top:-10px;border-right:1px solid #8d97a1;border-bottom:1px solid #8d97a1}
+.c::after{right:-10px;top:-10px;border-left:1px solid #8d97a1;border-bottom:1px solid #8d97a1}
+.c i::before{left:-10px;bottom:-10px;border-right:1px solid #8d97a1;border-top:1px solid #8d97a1}
+.c i::after{right:-10px;bottom:-10px;border-left:1px solid #8d97a1;border-top:1px solid #8d97a1}
+.c img{background-size:cover!important;width:100%;object-fit:cover;object-position:top;background:var(--paper)}
+.c .pl{position:absolute;left:10px;bottom:10px;height:36px;padding:0 12px 0 10px;border-radius:5px;background:var(--ink);color:#fff;font-weight:600;font-size:14px;display:flex;align-items:center;gap:7px}
+.c .ok{position:absolute;right:10px;top:10px;width:36px;height:36px;border-radius:50%;background:var(--or);display:none;place-items:center}
+.c.on .ok{display:grid}.c.on img{outline:4px solid var(--or);outline-offset:-4px}
+.pa{background:var(--paper);padding-block:64px}
+.se{padding-block:64px}
+.se p.l,.pa p.l{margin-top:12px;font-size:18px;color:var(--soft)}
+.ev{display:grid;gap:44px;margin-top:34px}
+.ev figure{margin:0}
+.st{display:grid;grid-auto-flow:column;grid-auto-columns:min(74vw,350px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-block:14px 8px}
+.st>div{scroll-snap-align:start}
+.st .im{aspect-ratio:4/3;background:#fff;display:grid;place-items:center;overflow:hidden}
+.st .im img{width:100%;height:100%;object-fit:cover}
+.st .im.n img{object-fit:contain}
+.st b{display:block;margin-top:10px;font-family:SG;font-size:19px}
+.st span{font-size:15.5px;color:var(--soft)}
+.az{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.az figure{margin:0;background:var(--paper);display:flex;flex-direction:column}
+.az .im{aspect-ratio:1;overflow:hidden}.az img{width:100%;height:100%;object-fit:cover;object-position:top}
+.az figure:nth-child(2) img{object-fit:contain;background:#fff}.az figcaption{padding:10px 12px;font-weight:600}
+.tr{display:grid;gap:14px;margin-top:28px}
+.tr a{display:grid;grid-template-columns:88px 1fr;gap:16px;align-items:center;color:inherit;text-decoration:none;background:#fff;padding:14px}
+.tr img{width:88px;height:88px;object-fit:cover;border-radius:18px}
+.tr b{font:700 23px/1.1 SG,sans-serif}.tr u{font-size:15.5px}
+.dv{background:var(--ink);color:#fff;padding-block:64px 72px}
+.dv p{color:#d3d9e0;margin-top:12px}
+.ch{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 20px;padding:0;border:0}
+.ch legend{padding:0 0 12px;font-weight:600}
+.ch label{position:relative;display:flex;align-items:center;min-height:48px;padding:0 16px;border:1px solid #66717f;border-radius:6px;font-weight:600;cursor:pointer}
+.ch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.ch label:has(:checked){background:#fff;color:var(--ink);border-color:#fff}
+.ch label:has(:focus-visible){outline:3px solid #8fb5ff;outline-offset:3px}
+.dv .f{display:grid;gap:8px;font-weight:600}
+.dv input[type=text]{min-height:52px;padding:0 14px;border:1px solid #66717f;border-radius:6px;background:#fff;color:var(--ink);font-size:17px;width:100%}
+.ms{margin:22px 0;padding:16px 18px;background:#dcf8c6;color:#10201a;border-radius:10px 10px 10px 2px;font-size:16.5px;white-space:pre-line;overflow-wrap:anywhere}
+.dg{display:grid;gap:28px}
+footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
+footer{background:var(--ink);color:#d3d9e0;border-top:1px solid #333d4a;padding:24px 0 34px;font-size:15.5px}
+.ft{position:fixed;inset:auto 0 0;z-index:6;background:#fff;border-top:1px solid var(--line);padding:10px 16px}
+.ft .b{width:100%;max-width:520px;margin:auto;display:flex}
+dialog{border:0;padding:0;width:min(940px,100%);max-width:100%;max-height:100dvh;margin:auto;background:#fff;color:var(--ink)}
+dialog::backdrop{background:rgba(11,19,32,.86)}
+.dl{display:grid}
+.dl .im{background:var(--paper);display:grid;place-items:center}
+.dl .im>*{max-height:62dvh;width:auto}
+.dl .tx{padding:18px 18px 22px;display:grid;gap:12px;align-content:center}
+.dl .tx p{color:var(--soft)}
+.rw{display:flex;flex-wrap:wrap;gap:10px}.rw .b{flex:1 1 200px}
+.gh{background:#fff;border:1px solid var(--line)}.gh:hover{background:var(--paper)}
+@media(min-width:760px){
+ .g{gap:34px}.c{margin-bottom:34px}
+ .az{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .tr{grid-template-columns:repeat(3,1fr)}
+ .dg{grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+ .dl{grid-template-columns:3fr 2fr}.dl .im>*{max-height:84dvh}
+ .hero{padding-block:36px 32px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#pieces{scroll-margin-top:0}html{scroll-padding-top:0}
+
+.bar .w{align-items:center}.bar small{font-weight:400;font-size:13.5px;opacity:.72;margin-left:7px}
+.sb{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:18px;font-size:15.5px;color:var(--soft);flex-wrap:wrap}
+.sb label{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink)}
+select{font:600 16px PX,sans-serif;color:var(--ink);min-height:44px;border:1px solid var(--line);border-radius:6px;background:#fff;padding:0 12px;max-width:230px}
+.c.s img{border-top:16px solid var(--ink);box-sizing:content-box}.c .lk{position:absolute;left:10px;bottom:10px;height:36px;padding:0 13px;border-radius:5px;background:#fff;border:1px solid var(--ink);font-weight:600;font-size:14px;display:flex;align-items:center}
+.c.a{background:var(--paper);padding:8%}.c.a img{border:5px solid var(--ink);border-radius:22px;background:#fff}.c.a.crm{padding:0}.c.a.crm img{border:0;border-radius:0}
+.mo{display:flex;justify-content:center;padding:6px 0 56px}
+.ap{display:grid;gap:22px;margin-top:34px}
+.ap a{display:grid;grid-template-rows:auto 1fr;color:#fff;text-decoration:none;overflow:hidden;padding:28px 24px 0;min-height:420px;position:relative}
+.ap b{font:700 34px/1 SG,sans-serif;letter-spacing:-.03em;display:block}.ap p{font-size:18px;margin:10px 0 16px;line-height:1.35}
+.ap u{font-weight:600;display:inline-flex;min-height:44px;align-items:center}
+.ap .ph{display:flex;gap:16px;align-items:flex-start;height:290px;margin-top:14px}
+.ph img{width:200px;border:6px solid #0b1320;border-radius:26px;background:#fff}.ph img+img{margin-top:44px}
+.ap .de{margin-top:14px;height:290px}.de img{width:135%;max-width:none;border:6px solid #0b1320;border-bottom:0;border-radius:12px 12px 0 0}
+.fm{display:grid;grid-auto-flow:column;grid-auto-columns:min(56vw,250px);gap:14px;overflow-x:auto;scroll-snap-type:x proximity;margin-top:30px;padding-bottom:12px}
+.fm button{padding:0;border:0;background:none;text-align:left;scroll-snap-align:start;font:600 17px/1.3 PX,sans-serif}.fm img{aspect-ratio:3/4;object-fit:cover;width:100%;margin-bottom:10px}.fm span{display:block;font-weight:400;font-size:15.5px;color:var(--soft)}
+.st .im.n{background:#fff}
+.sw{display:grid;gap:26px;margin-top:32px}.sw a,.sw div.x{color:inherit;text-decoration:none;display:block}
+.sw .br{border:1px solid #b9c1c8;background:#fff}.sw .br::before{content:"";display:block;height:18px;background:radial-gradient(circle at 12px 9px,#ff5a1f 3.5px,transparent 4px),radial-gradient(circle at 25px 9px,#b9c1c8 3.5px,transparent 4px),radial-gradient(circle at 38px 9px,#b9c1c8 3.5px,transparent 4px),#eef0f1}
+.sw img{aspect-ratio:16/10;object-fit:cover;object-position:0 0;width:100%}
+.sw b{font:600 21px/1.2 SG,sans-serif;display:block;margin-top:12px}.sw span{color:var(--soft);font-size:15.5px;overflow-wrap:anywhere}
+.ll{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:18px}.ll a{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;background:#fff;border:1px solid var(--line);border-radius:6px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15.5px}.ll a:hover{border-color:var(--ink)}
+.se h3{margin-top:44px}
+[hidden]{display:none!important}.sb{display:block;padding-top:14px}#ju{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}#ju a{flex:none;min-height:44px;display:flex;align-items:center;padding:0 14px;background:var(--paper);border-radius:6px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.gt{padding-top:44px;font-size:clamp(28px,6vw,42px)}.sh{padding:30px 0 4px;scroll-margin-top:62px}.hd{display:flex;align-items:center;gap:14px;min-height:44px}.hd h3{margin:0;flex:1}.hd small{font:400 15px PX,sans-serif;color:var(--soft);letter-spacing:0}
+.se .sh h3{margin:0}.al{font-weight:600;font-size:16px;color:var(--ink);background:none;border:0;text-decoration:underline;text-underline-offset:3px;min-height:44px;display:inline-flex;align-items:center;padding:0;white-space:nowrap}
+.ars{display:none;gap:6px}.ar{width:44px;height:44px;border:1px solid var(--line);border-radius:6px;background:#fff;display:grid;place-items:center}.ar:disabled{opacity:.35;cursor:default}
+.rl{--rh:250px;display:flex;align-items:flex-start;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:16px;margin:12px -16px 0;padding:0 16px 14px;scrollbar-width:thin}
+.c.r{flex:none;width:auto;margin:0;scroll-snap-align:start}.c.r::before,.c.r::after{display:none}.c.r img{height:var(--rh);width:auto;max-width:none;object-fit:cover;object-position:top}.c.r .cp{display:block;margin-top:8px;font-size:14.5px;font-weight:600;line-height:1.3;width:0;min-width:100%}.c.r .cp:empty{display:none}
+.c.r .pl,.c.r .lk{bottom:auto;top:calc(var(--rh) - 46px)}.c.r.a{padding:0;background:none}.c.r.a img{border-width:4px;border-radius:18px}.c.r.a.crm img{border:0;border-radius:0}.c.r.s img{object-position:0 0;border-top-width:10px;box-sizing:border-box}
+@media(min-width:760px){.rl{--rh:340px}.ars{display:flex}}
+@media(min-width:760px){.ap{grid-template-columns:1fr 1fr}.sw{grid-template-columns:repeat(3,1fr)}.ap .ph,.ap .de{height:340px}}
+</style><script>addEventListener('error',e=>{const t=e.target;if(t.tagName=='IMG'&&/\/a1\/.*\.avif$/.test(t.src))t.src=t.src.replace('/a1/','/').replace('.avif','.webp')},true)</script><style>
 .fh{color:#fff;padding-block:44px 0;overflow:hidden}.fh .w{display:grid;gap:34px}.fh p{font-size:20px;line-height:1.4;margin-top:16px}.fh h1{font-size:clamp(48px,13vw,92px)}
 .sto{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.sto .b{background:#fff;color:var(--ink)}.sto .b.o{background:transparent;color:#fff;border:1px solid #fff}
 .fh .ph{display:flex;justify-content:center;gap:16px;height:430px}.fh .ph img{width:min(44vw,250px);height:auto;border-width:7px;align-self:flex-start}.fh .ph img+img{margin-top:60px}
@@ -13,5 +142,5 @@
 body{padding-bottom:0}
 @media(min-width:760px){.fh .w{grid-template-columns:1fr 1fr;align-items:center}.fh .dw{grid-template-columns:5fr 7fr}.fh .ph{height:520px}.fe{grid-template-columns:repeat(3,1fr)}.tg{grid-template-columns:repeat(4,1fr)}.vi{grid-template-columns:1fr 1fr}.lg{grid-template-columns:1fr 1fr}.lg figure:first-child{grid-column:1/-1}}
 </style></head><body>
-<header><div class="w"><a class="mk" href="/"><img src="/vitrine/i/x.webp" alt="" width="200" height="147">EXPERTIA</a></div></header><main><section class="fh" style="background:#1d3a57"><div class="w"><div><h1>DistriPro</h1><p>L’appli où les restaurants de Nosy Be commandent emballages, frites fraîches et légumes.</p><div class="sto"><a class="b" target="_blank" rel="noopener" href="https://apps.apple.com/fr/app/distripro/id6829438664">App Store</a><a class="b" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.chris97416.distripro">Google Play</a><a class="b o" target="_blank" rel="noopener" href="https://distripro207.com">Le site</a></div></div><div class="ph"><img src="/vitrine/i/a-dp1.webp" alt="Écran DistriPro" width="690" height="1500"><img src="/vitrine/i/a-dp4.webp" alt="Écran DistriPro" width="690" height="1500"></div></div></section>
-<section class="se"><div class="w"><h2>Ce qu’on y fait</h2><div class="fe"><div><h3>Trois gestes</h3><p>On choisit ses produits, puis son jour de livraison, et on est livré.</p></div><div><h3>Le catalogue ouvert à tous</h3><p>Les produits et les prix se consultent sans créer de compte.</p></div><div><h3>Payer à la livraison</h3><p>En espèces ou par Orange Money.</p></div><div><h3>Une liste toute prête</h3><p>L’appli conseille les emballages selon le type d’établissement et calcule leur coût par plat.</p></div><div><h3>Les papiers en ordre</h3><p>Factures et bons de livraison en PDF, avec ce qu’il reste à payer.</p></div><div><h3>Trois langues</h3><p>Français, anglais, italien.</p></div></div></div></section><section class="pa"><div class="w"><h2>Les écrans</h2><div class="sc" tabindex="0" aria-label="Écrans de l’appli"><figure><img loading="lazy" src="/vitrine/i/a-dp1.webp" alt="Le catalogue" width="690" height="1500"><figcaption>Le catalogue</figcaption></figure><figure><img loading="lazy" src="/vitrine/i/a-dp2.webp" alt="Les frites Frity" width="690" height="1500"><figcaption>Les frites Frity</figcaption></figure><figure><img loading="lazy" src="/vitrine/i/a-dp3.webp" alt="La fiche d’un produit" width="690" height="1500"><figcaption>La fiche d’un produit</figcaption></figure><figure><img loading="lazy" src="/vitrine/i/a-dp4.webp" alt="La liste conseillée" width="690" height="1500"><figcaption>La liste conseillée</figcaption></figure></div></div></section><section class="se"><div class="w vi"><div><h2>Son film</h2><p class="l">L’application, 42 secondes. Fait ici aussi.</p></div><video controls playsinline preload="none" poster="/vitrine/i/f-2e2cc.webp" src="/vitrine/v/2e2cc.mp4" width="720" height="1280"></video></div></section><section class="pa"><div class="w"><h2>Autour de l’appli</h2><p class="l">DistriPro est à nous. Le logo, les imprimés et les affiches viennent du même atelier.</p><div class="tg"><img loading="lazy" src="/vitrine/i/5d6ab.webp" alt="L’icône de l’application, DistriPro" width="1024" height="1024"><img loading="lazy" src="/vitrine/i/fead2.webp" alt="Le catalogue emballages, DistriPro" width="1280" height="903"><img loading="lazy" src="/vitrine/i/834ef.webp" alt="Le logo en volume, FRITY" width="1280" height="1280"><img loading="lazy" src="/vitrine/i/de2b1.webp" alt="Le sachet, FRITY" width="1280" height="1280"><img loading="lazy" src="/vitrine/i/6990b.webp" alt="Le flyer, FRITY" width="1070" height="1500"><img loading="lazy" src="/vitrine/i/43643.webp" alt="Monsieur Frity, casquette, FRITY" width="1120" height="1500"><img loading="lazy" src="/vitrine/i/1104a.webp" alt="Visuel Facebook, FRITY" width="1080" height="1080"><img loading="lazy" src="/vitrine/i/s-distripro.webp" alt="Boutique pour les pros, DistriPro" width="1100" height="688"></div></div></section><section class="fin"><div class="w"><h2>La vôtre, on en parle ?</h2><p>Écrivez-nous votre activité, on vous répond sur WhatsApp.</p><a class="b" href="https://wa.me/261373437912?text=Bonjour%20Expertia%2C%0AJ%E2%80%99ai%20vu%20la%20fiche%20DistriPro.%20Je%20voudrais%20une%20appli%20pour%20mon%20activit%C3%A9.%0AMon%20activit%C3%A9%20%3A%20">Je veux mon appli</a></div></section></main><footer><div class="w">Expertia, Nosy Be, Madagascar<br><a href="https://wa.me/261373437912">WhatsApp : 037 34 379 12</a><br><a href="/conseil-ia.html">Conseil en IA et automatisation</a></div></footer></body></html>
+<header><div class="w"><a class="mk" href="/"><img src="/vitrine/a1/i/x.avif" alt="" width="200" height="147">EXPERTIA</a></div></header><main><section class="fh" style="background:#1d3a57"><div class="w"><div><h1>DistriPro</h1><p>L’appli où les restaurants de Nosy Be commandent emballages, frites fraîches et légumes.</p><div class="sto"><a class="b" target="_blank" rel="noopener" href="https://apps.apple.com/fr/app/distripro/id6829438664">App Store</a><a class="b" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.chris97416.distripro">Google Play</a><a class="b o" target="_blank" rel="noopener" href="https://distripro207.com">Le site</a></div></div><div class="ph"><img src="/vitrine/a1/i/a-dp1.avif" style="background-color:#d7dde5" alt="Écran DistriPro" width="690" height="1500"><img src="/vitrine/a1/i/a-dp4.avif" style="background-color:#d8dddc" alt="Écran DistriPro" width="690" height="1500"></div></div></section>
+<section class="se"><div class="w"><h2>Ce qu’on y fait</h2><div class="fe"><div><h3>Trois gestes</h3><p>On choisit ses produits, puis son jour de livraison, et on est livré.</p></div><div><h3>Le catalogue ouvert à tous</h3><p>Les produits et les prix se consultent sans créer de compte.</p></div><div><h3>Payer à la livraison</h3><p>En espèces ou par Orange Money.</p></div><div><h3>Une liste toute prête</h3><p>L’appli conseille les emballages selon le type d’établissement et calcule leur coût par plat.</p></div><div><h3>Les papiers en ordre</h3><p>Factures et bons de livraison en PDF, avec ce qu’il reste à payer.</p></div><div><h3>Trois langues</h3><p>Français, anglais, italien.</p></div></div></div></section><section class="pa"><div class="w"><h2>Les écrans</h2><div class="sc" tabindex="0" aria-label="Écrans de l’appli"><figure><img loading="lazy" src="/vitrine/a1/i/a-dp1.avif" style="background-color:#d7dde5" alt="Le catalogue" width="690" height="1500"><figcaption>Le catalogue</figcaption></figure><figure><img loading="lazy" src="/vitrine/a1/i/a-dp2.avif" style="background-color:#cad2d9" alt="Les frites Frity" width="690" height="1500"><figcaption>Les frites Frity</figcaption></figure><figure><img loading="lazy" src="/vitrine/a1/i/a-dp3.avif" style="background-color:#e1dbd8" alt="La fiche d’un produit" width="690" height="1500"><figcaption>La fiche d’un produit</figcaption></figure><figure><img loading="lazy" src="/vitrine/a1/i/a-dp4.avif" style="background-color:#d8dddc" alt="La liste conseillée" width="690" height="1500"><figcaption>La liste conseillée</figcaption></figure></div></div></section><section class="se"><div class="w vi"><div><h2>Son film</h2><p class="l">L’application, 42 secondes. Fait ici aussi.</p></div><video controls playsinline preload="none" poster="/vitrine/i/f-2e2cc.webp" src="/vitrine/v/2e2cc.mp4" width="720" height="1280"></video></div></section><section class="pa"><div class="w"><h2>Autour de l’appli</h2><p class="l">DistriPro est à nous. Le logo, les imprimés et les affiches viennent du même atelier.</p><div class="tg"><img loading="lazy" src="/vitrine/a1/i/5d6ab.avif" style="background-color:#395750" alt="L’icône de l’application, DistriPro" width="1024" height="1024"><img loading="lazy" src="/vitrine/a1/i/fead2.avif" style="background-color:#b7c0ba" alt="Le catalogue emballages, DistriPro" width="1280" height="903"><img loading="lazy" src="/vitrine/a1/i/834ef.avif" style="background-color:#e8c5ae" alt="Le logo en volume, FRITY" width="1280" height="1280"><img loading="lazy" src="/vitrine/a1/i/de2b1.avif" style="background-color:#ded0be" alt="Le sachet, FRITY" width="1280" height="1280"><img loading="lazy" src="/vitrine/a1/i/6990b.avif" style="background-color:#dc9b87" alt="Le flyer, FRITY" width="1070" height="1500"><img loading="lazy" src="/vitrine/a1/i/43643.avif" style="background-color:#d6b597" alt="Monsieur Frity, casquette, FRITY" width="1120" height="1500"><img loading="lazy" src="/vitrine/a1/i/1104a.avif" style="background-color:#978e82" alt="Visuel Facebook, FRITY" width="1080" height="1080"><img loading="lazy" src="/vitrine/a1/i/s-distripro.avif" style="background-color:#8b9b96" alt="Boutique pour les pros, DistriPro" width="1100" height="688"></div></div></section><section class="fin"><div class="w"><h2>La vôtre, on en parle ?</h2><p>Écrivez-nous votre activité, on vous répond sur WhatsApp.</p><a class="b" href="https://wa.me/261373437912?text=Bonjour%20Expertia%2C%0AJ%E2%80%99ai%20vu%20la%20fiche%20DistriPro.%20Je%20voudrais%20une%20appli%20pour%20mon%20activit%C3%A9.%0AMon%20activit%C3%A9%20%3A%20">Je veux mon appli</a></div></section></main><footer><div class="w">Expertia, Nosy Be, Madagascar<br><a href="https://wa.me/261373437912">WhatsApp : 037 34 379 12</a><br><a href="/conseil-ia.html">Conseil en IA et automatisation</a></div></footer></body></html>
