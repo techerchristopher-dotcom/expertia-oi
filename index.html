@@ -86,7 +86,6 @@ header .w{display:flex;align-items:center;justify-content:space-between;height:6
 .dv .f{display:grid;gap:8px;font-weight:600}
 .dv input[type=text]{min-height:52px;padding:0 14px;border:1px solid #66717f;border-radius:6px;background:#fff;color:var(--ink);font-size:17px;width:100%}
 .ms{margin:22px 0;padding:16px 18px;background:#dcf8c6;color:#10201a;border-radius:10px 10px 10px 2px;font-size:16.5px;white-space:pre-line;overflow-wrap:anywhere}
-.nt{display:none;margin-top:16px;padding:14px 16px;background:#ffc72c;color:var(--ink);border-radius:6px}
 .dg{display:grid;gap:28px}
 footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
 footer{background:var(--ink);color:#d3d9e0;border-top:1px solid #333d4a;padding:24px 0 34px;font-size:15.5px}
@@ -131,15 +130,15 @@ dialog::backdrop{background:rgba(11,19,32,.86)}
 <section class="dv" id="devis"><div class="w dg"><div><h2>Votre devis en un message</h2><p>Cochez ce qu’il vous faut. Le message s’écrit tout seul, vous l’envoyez sur WhatsApp.</p>
 <fieldset class="ch" id="ch"><legend>Il me faut</legend></fieldset>
 <label class="f" for="act">Votre activité<input type="text" id="act" autocomplete="organization" maxlength="80" placeholder="Restaurant, hôtel, boutique…"></label></div>
-<div><b>Le message</b><div class="ms" id="ms"></div><button class="b" id="go" style="width:100%">Envoyer sur WhatsApp</button><div class="nt" id="nt" role="status">Aperçu : le numéro WhatsApp reste à choisir. Ensuite, ce bouton ouvrira WhatsApp avec ce message déjà écrit.</div></div></div></section>
+<div><b>Le message</b><div class="ms" id="ms"></div><button class="b" id="go" style="width:100%">Envoyer sur WhatsApp</button></div></div></section>
 </main>
-<footer><div class="w">Expertia, Nosy Be, Madagascar<br><a href="/conseil-ia.html">Conseil en IA et automatisation</a></div></footer>
+<footer><div class="w">Expertia, Nosy Be, Madagascar<br><a href="https://wa.me/261373437912">WhatsApp : 037 34 379 12</a><br><a href="/conseil-ia.html">Conseil en IA et automatisation</a></div></footer>
 <div class="ft"><a class="b" href="#devis" id="ft">Demander un devis</a></div>
 <dialog id="d" aria-labelledby="dt"><div class="dl"><div class="im" id="di"></div><div class="tx"><h3 id="dt"></h3><p id="dp"></p><div class="rw"><button class="b" id="dw"></button><button class="b gh" id="dx">Fermer</button></div></div></div></dialog>
 <script>
 {
-// Numéro WhatsApp d'Expertia, chiffres seuls avec l'indicatif (ex. 261...). Vide = le bouton n'ouvre rien.
-const WA='';
+// Numéro WhatsApp d'Expertia, chiffres seuls avec l'indicatif.
+const WA='261373437912';
 const T={logo:'Logo',print:'Flyer, carte, affiche',wear:'Tee-shirt, casquette',social:'Réseaux sociaux',film:'Film',site:'Site web',app:'Application'};
 const P=[
 ['tee','wear','Tee-shirt d’équipe','Taxi Food',900,1053],
@@ -194,7 +193,7 @@ addEventListener('resize',()=>{if(cols()!=nc)draw()});
 const need=()=>Object.keys(T).filter(k=>$('n-'+k).checked);
 const msg=()=>{const n=need().map(k=>T[k].toLowerCase()),s=[...sel].map(k=>`« ${P[k][2]} » (${P[k][3]})`),a=act.value.trim();
  return 'Bonjour Expertia,\n'+(n.length?'Il me faut : '+n.join(' ; ')+'.':'Je voudrais un devis.')+(s.length?'\nJ’ai aimé '+s.join(', ')+'.':'')+(a?'\nMon activité : '+a+'.':'')+''+(n.length||s.length?'\nPouvez-vous me faire un devis ?':'')};
-const sync=()=>{$('ms').textContent=msg();const n=sel.size;$('ft').textContent=n?`Demander un devis (${n} pièce${n>1?'s':''} choisie${n>1?'s':''})`:'Demander un devis';$('nt').style.display='none'};
+const sync=()=>{$('ms').textContent=msg();const n=sel.size;$('ft').textContent=n?`Demander un devis (${n} pièce${n>1?'s':''} choisie${n>1?'s':''})`:'Demander un devis'};
 $('fl').onclick=e=>{const b=e.target.closest('button');if(!b)return;flt=b.dataset.f;for(const x of $('fl').children)x.setAttribute('aria-pressed',x==b);draw();const y=$('fl').getBoundingClientRect().top;if(y<=8)$('pieces').scrollIntoView();b.scrollIntoView({inline:'center',block:'nearest'})};
 const lab=()=>{$('dw').textContent=sel.has(cur)?'Retirer de ma demande':'Je veux ça pour moi'};
 $('g').onclick=e=>{const b=e.target.closest('.c');if(!b)return;cur=+b.dataset.k;const p=P[cur];$('di').innerHTML=p[6]?`<video controls playsinline preload="none" poster="/vitrine/i/${p[0]}.webp" src="/vitrine/v/${p[6]}.mp4" width="480" height="854"></video>`:`<img src="/vitrine/i/${p[0]}.webp" alt="${p[2]}">`;$('dt').textContent=p[2];$('dp').textContent=T[p[1]]+', pour notre marque '+p[3];lab();$('d').showModal();const v=$('di').querySelector('video');if(v)v.play().catch(()=>{})};
@@ -202,7 +201,7 @@ $('dw').onclick=()=>{const k=P[cur][1];if(sel.has(cur)){sel.delete(cur);if(![...
 $('dx').onclick=()=>$('d').close();
 $('d').onclick=e=>{if(e.target==$('d'))$('d').close()};
 $('d').addEventListener('close',()=>{$('di').innerHTML='';document.querySelector(`[data-k="${cur}"]`)?.focus({preventScroll:true})});
-$('ch').onchange=sync;act.oninput=sync;$('go').onclick=()=>{if(!WA){$('nt').style.display='block';return}location.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg())};
+$('ch').onchange=sync;act.oninput=sync;$('go').onclick=()=>{location.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg())};
 const start=()=>{draw();sync()};
 start();
 }
